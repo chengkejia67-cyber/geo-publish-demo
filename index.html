@@ -2515,11 +2515,24 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .geo-row-action.danger { color: var(--geo-red); }
 
     #geo-publish-design .geo-platform-content { padding: 18px; }
-    #geo-publish-design .geo-platform-intro { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+    #geo-publish-design .geo-platform-intro { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
     #geo-publish-design .geo-platform-intro p { margin: 0; color: var(--geo-text-soft); font-size: 12px; }
-    #geo-publish-design .geo-platform-filter { display: flex; gap: 7px; flex-wrap: wrap; }
-    #geo-publish-design .geo-filter-chip { padding: 6px 9px; border: 1px solid var(--geo-border); border-radius: 7px; color: var(--geo-text-soft); background: var(--geo-surface); font-size: 11px; }
-    #geo-publish-design .geo-filter-chip.is-active { border-color: var(--geo-blue); color: var(--geo-blue); background: var(--geo-blue-soft); }
+    #geo-publish-design .geo-platform-searchbar { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; padding: 12px; border: 1px solid #d9e6ff; border-radius: 12px; background: linear-gradient(110deg, var(--geo-blue-soft), var(--geo-surface)); }
+    #geo-publish-design .geo-platform-search { display: flex; align-items: center; gap: 8px; min-width: 260px; flex: 1; height: 38px; padding: 0 12px; border: 1px solid var(--geo-blue); border-radius: 20px; background: var(--geo-surface); }
+    #geo-publish-design .geo-platform-search span { color: var(--geo-text-faint); font-size: 15px; }
+    #geo-publish-design .geo-platform-search input { width: 100%; height: 34px; border: 0; outline: 0; color: var(--geo-text); background: transparent; font-size: 12px; }
+    #geo-publish-design .geo-search-primary { min-width: 84px; border-radius: 20px; }
+    #geo-publish-design .geo-search-secondary { min-width: 84px; border-radius: 20px; border-color: transparent; background: var(--geo-surface); color: var(--geo-blue); }
+    #geo-publish-design .geo-filter-card { margin-bottom: 16px; padding: 0 16px; border: 1px solid var(--geo-border); border-radius: 12px; background: var(--geo-surface); }
+    #geo-publish-design .geo-filter-line { display: flex; align-items: flex-start; gap: 12px; padding: 13px 0; border-bottom: 1px solid var(--geo-border); }
+    #geo-publish-design .geo-filter-line:last-child { border-bottom: 0; }
+    #geo-publish-design .geo-filter-label { flex: 0 0 76px; padding-top: 5px; color: var(--geo-text-soft); font-size: 12px; font-weight: 600; }
+    #geo-publish-design .geo-filter-options { display: flex; flex: 1; flex-wrap: wrap; gap: 4px 7px; }
+    #geo-publish-design .geo-filter-option { padding: 5px 10px; border: 0; border-radius: 16px; color: var(--geo-text-soft); background: transparent; cursor: pointer; font-size: 11px; white-space: nowrap; }
+    #geo-publish-design .geo-filter-option:hover { color: var(--geo-blue); background: var(--geo-blue-soft); }
+    #geo-publish-design .geo-filter-option.is-active { color: #ffffff; background: var(--geo-blue); box-shadow: 0 3px 8px rgba(47, 107, 242, 0.2); }
+    #geo-publish-design .geo-platform-summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 9px; color: var(--geo-text-soft); font-size: 11px; }
+    #geo-publish-design .geo-platform-summary strong { color: var(--geo-text); }
     #geo-publish-design .geo-media-table { width: 100%; border: 1px solid var(--geo-border); border-radius: 9px; overflow: hidden; }
     #geo-publish-design .geo-media-row { display: grid; grid-template-columns: 1.6fr 1fr .8fr .9fr .9fr auto; gap: 12px; align-items: center; padding: 13px 14px; border-bottom: 1px solid var(--geo-border); }
     #geo-publish-design .geo-media-row:last-child { border-bottom: 0; }
@@ -2527,6 +2540,28 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .geo-media-name { color: var(--geo-text); font-weight: 650; }
     #geo-publish-design .geo-media-sub { margin-top: 4px; color: var(--geo-text-faint); font-size: 10px; }
     #geo-publish-design .geo-mini-badge { padding: 4px 6px; border-radius: 5px; color: var(--geo-green); background: var(--geo-green-soft); font-size: 10px; }
+    #geo-publish-design .geo-media-empty { padding: 30px 16px; color: var(--geo-text-faint); text-align: center; font-size: 12px; }
+
+    #geo-publish-design .platform-picker { padding: 10px; border: 1px solid var(--geo-border); border-radius: 9px; background: var(--geo-surface-soft); }
+    #geo-publish-design .platform-picker-toolbar { margin-bottom: 9px; }
+    #geo-publish-design .platform-search { display: flex; align-items: center; gap: 7px; height: 34px; padding: 0 9px; border: 1px solid var(--geo-border-strong); border-radius: 7px; background: var(--geo-surface); }
+    #geo-publish-design .platform-search span { color: var(--geo-text-faint); font-size: 13px; }
+    #geo-publish-design .platform-search input { width: 100%; height: 30px; border: 0; outline: 0; color: var(--geo-text); background: transparent; font-size: 11px; }
+    #geo-publish-design .platform-filter-options { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 9px; }
+    #geo-publish-design .platform-filter-options .geo-filter-option { padding: 4px 8px; font-size: 10px; }
+    #geo-publish-design .platform-select-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-height: 282px; overflow: auto; padding-right: 2px; }
+    #geo-publish-design .platform-option[hidden] { display: none; }
+
+    #geo-publish-design .geo-batch-modal { position: absolute; z-index: 14; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(24, 35, 53, 0.32); }
+    #geo-publish-design .geo-batch-card { width: min(520px, 100%); border: 1px solid var(--geo-border); border-radius: 14px; background: var(--geo-surface); box-shadow: 0 18px 48px rgba(31, 47, 72, 0.2); }
+    #geo-publish-design .geo-batch-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 17px 18px 14px; border-bottom: 1px solid var(--geo-border); }
+    #geo-publish-design .geo-batch-title { font-size: 15px; font-weight: 750; }
+    #geo-publish-design .geo-batch-body { padding: 16px 18px; }
+    #geo-publish-design .geo-batch-body p { margin: 0 0 10px; color: var(--geo-text-soft); font-size: 11px; line-height: 1.55; }
+    #geo-publish-design .geo-batch-textarea { width: 100%; min-height: 145px; padding: 10px; border: 1px solid var(--geo-border-strong); border-radius: 8px; outline: 0; color: var(--geo-text); background: var(--geo-surface); font-size: 12px; line-height: 1.65; resize: vertical; }
+    #geo-publish-design .geo-batch-textarea:focus { border-color: var(--geo-blue); box-shadow: 0 0 0 3px rgba(47, 107, 242, 0.1); }
+    #geo-publish-design .geo-batch-hint { margin-top: 8px; color: var(--geo-text-faint); font-size: 10px; }
+    #geo-publish-design .geo-batch-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 18px; border-top: 1px solid var(--geo-border); }
 
     #geo-publish-design .geo-creation-view { padding: 0; }
     #geo-publish-design .creation-inner { max-width: 1260px; margin: 0 auto; padding: 22px 24px 28px; }
@@ -2618,6 +2653,7 @@ html&gt;body{padding:0}&lt;/style&gt;
       #geo-publish-design .creation-grid { grid-template-columns: 270px minmax(0, 1fr); }
       #geo-publish-design .geo-media-row { grid-template-columns: 1.5fr 1fr .8fr .9fr auto; }
       #geo-publish-design .geo-media-row &gt; :nth-child(4) { display: none; }
+      #geo-publish-design .geo-filter-line { gap: 8px; }
     }
 
     @media (max-width: 700px) {
@@ -2640,6 +2676,13 @@ html&gt;body{padding:0}&lt;/style&gt;
       #geo-publish-design .platform-select-grid { grid-template-columns: 1fr; }
       #geo-publish-design .drawer-foot { align-items: flex-start; flex-direction: column; }
       #geo-publish-design .drawer-submit { width: 100%; }
+      #geo-publish-design .geo-platform-searchbar { align-items: stretch; flex-wrap: wrap; }
+      #geo-publish-design .geo-platform-search { min-width: 100%; }
+      #geo-publish-design .geo-search-primary,
+      #geo-publish-design .geo-search-secondary { flex: 1; }
+      #geo-publish-design .geo-filter-line { flex-direction: column; gap: 5px; }
+      #geo-publish-design .geo-filter-label { flex-basis: auto; padding-top: 0; }
+      #geo-publish-design .geo-platform-summary { align-items: flex-start; flex-direction: column; gap: 4px; }
     }
   &lt;/style&gt;
 
@@ -2794,20 +2837,93 @@ html&gt;body{padding:0}&lt;/style&gt;
           &lt;div data-page-panel=&quot;media&quot; hidden&gt;
             &lt;div class=&quot;geo-platform-content&quot;&gt;
               &lt;div class=&quot;geo-platform-intro&quot;&gt;
-                &lt;p&gt;已接入软文街 API，可按媒体与渠道自由选择发文平台。&lt;/p&gt;
-                &lt;div class=&quot;geo-platform-filter&quot; aria-label=&quot;媒体类型筛选&quot;&gt;
-                  &lt;span class=&quot;geo-filter-chip is-active&quot;&gt;全部&lt;/span&gt;
-                  &lt;span class=&quot;geo-filter-chip&quot;&gt;综合门户&lt;/span&gt;
-                  &lt;span class=&quot;geo-filter-chip&quot;&gt;行业媒体&lt;/span&gt;
-                  &lt;span class=&quot;geo-filter-chip&quot;&gt;低价专区&lt;/span&gt;
+                &lt;p&gt;已接入软文街 API，可按频道类型和综合门户筛选媒体平台。&lt;/p&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;geo-platform-searchbar&quot; aria-label=&quot;媒体平台搜索&quot;&gt;
+                &lt;label class=&quot;geo-platform-search&quot; aria-label=&quot;搜索媒体平台&quot;&gt;&lt;span&gt;⌕&lt;/span&gt;&lt;input type=&quot;search&quot; placeholder=&quot;请输入平台名称或关键词&quot; data-media-search /&gt;&lt;/label&gt;
+                &lt;button type=&quot;button&quot; class=&quot;geo-button primary geo-search-primary&quot; data-media-search-button&gt;搜索&lt;/button&gt;
+                &lt;button type=&quot;button&quot; class=&quot;geo-button geo-search-secondary&quot; data-open-batch-search&gt;批量搜索&lt;/button&gt;
+              &lt;/div&gt;
+
+              &lt;div class=&quot;geo-filter-card&quot; aria-label=&quot;媒体平台筛选&quot;&gt;
+                &lt;div class=&quot;geo-filter-line&quot; data-media-filter-group=&quot;channel&quot;&gt;
+                  &lt;span class=&quot;geo-filter-label&quot;&gt;频道类型：&lt;/span&gt;
+                  &lt;div class=&quot;geo-filter-options&quot;&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option is-active&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;all&quot;&gt;不限&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;新闻资讯&quot;&gt;新闻资讯&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;财经商业&quot;&gt;财经商业&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;IT科技&quot;&gt;IT科技&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;健康医疗&quot;&gt;健康医疗&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;汽车网站&quot;&gt;汽车网站&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;亲子母婴&quot;&gt;亲子母婴&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;生活消费&quot;&gt;生活消费&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;教育培训&quot;&gt;教育培训&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;食品餐饮&quot;&gt;食品餐饮&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;工业贸易&quot;&gt;工业贸易&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;房产家居&quot;&gt;房产家居&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;女性时尚&quot;&gt;女性时尚&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;游戏动漫&quot;&gt;游戏动漫&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;酒店旅游&quot;&gt;酒店旅游&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;娱乐休闲&quot;&gt;娱乐休闲&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;能源环保&quot;&gt;能源环保&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;文化艺术&quot;&gt;文化艺术&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;体育运动&quot;&gt;体育运动&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;公益三农&quot;&gt;公益三农&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;低价专区&quot;&gt;低价专区&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;一口价&quot;&gt;一口价&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;优惠套餐&quot;&gt;优惠套餐&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;channel&quot; data-filter-value=&quot;报纸&quot;&gt;报纸&lt;/button&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+                &lt;div class=&quot;geo-filter-line&quot; data-media-filter-group=&quot;portal&quot;&gt;
+                  &lt;span class=&quot;geo-filter-label&quot;&gt;综合门户：&lt;/span&gt;
+                  &lt;div class=&quot;geo-filter-options&quot;&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option is-active&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;all&quot;&gt;不限&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;新浪网&quot;&gt;新浪网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;网易&quot;&gt;网易&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;凤凰网&quot;&gt;凤凰网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;搜狐网&quot;&gt;搜狐网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;腾讯网&quot;&gt;腾讯网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;中华网&quot;&gt;中华网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;千龙网&quot;&gt;千龙网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;中国网&quot;&gt;中国网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;中国日报&quot;&gt;中国日报&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;中国新闻网&quot;&gt;中国新闻网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;国际在线&quot;&gt;国际在线&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;北青网&quot;&gt;北青网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;环球网&quot;&gt;环球网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;光明网&quot;&gt;光明网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;中国青年网&quot;&gt;中国青年网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;中国经济网&quot;&gt;中国经济网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;央广网&quot;&gt;央广网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;人民网&quot;&gt;人民网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;央视网&quot;&gt;央视网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;新华网&quot;&gt;新华网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;东方网&quot;&gt;东方网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;大众网&quot;&gt;大众网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;和讯网&quot;&gt;和讯网&lt;/button&gt;
+                    &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-media-filter=&quot;portal&quot; data-filter-value=&quot;其他门户&quot;&gt;其他门户&lt;/button&gt;
+                  &lt;/div&gt;
                 &lt;/div&gt;
               &lt;/div&gt;
+
+              &lt;div class=&quot;geo-platform-summary&quot;&gt;&lt;span&gt;可发媒体 &lt;strong data-media-result-count&gt;13&lt;/strong&gt; 个&lt;/span&gt;&lt;span&gt;支持按平台名称、频道类型和综合门户组合筛选&lt;/span&gt;&lt;/div&gt;
               &lt;div class=&quot;geo-media-table&quot;&gt;
                 &lt;div class=&quot;geo-media-row header&quot;&gt;&lt;span&gt;媒体名称&lt;/span&gt;&lt;span&gt;媒体类型&lt;/span&gt;&lt;span&gt;参考价格&lt;/span&gt;&lt;span&gt;收录率&lt;/span&gt;&lt;span&gt;发布效率&lt;/span&gt;&lt;span&gt;操作&lt;/span&gt;&lt;/div&gt;
-                &lt;div class=&quot;geo-media-row&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;综合门户&lt;/span&gt;&lt;strong&gt;¥ 1.80&lt;/strong&gt;&lt;span&gt;96%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;一小时&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
-                &lt;div class=&quot;geo-media-row&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;综合门户&lt;/span&gt;&lt;strong&gt;¥ 1.80&lt;/strong&gt;&lt;span&gt;92%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
-                &lt;div class=&quot;geo-media-row&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;东方网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 上海&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 2.50&lt;/strong&gt;&lt;span&gt;98%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;一小时&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
-                &lt;div class=&quot;geo-media-row&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;行业门户&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 行业频道&lt;/div&gt;&lt;/div&gt;&lt;span&gt;行业媒体&lt;/span&gt;&lt;strong&gt;¥ 3.20&lt;/strong&gt;&lt;span&gt;89%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;新浪网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 1.80&lt;/strong&gt;&lt;span&gt;96%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;一小时&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;网易&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;网易&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 1.80&lt;/strong&gt;&lt;span&gt;95%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;凤凰网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;凤凰网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 2.20&lt;/strong&gt;&lt;span&gt;94%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;搜狐网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;搜狐网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 2.20&lt;/strong&gt;&lt;span&gt;93%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;腾讯网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;腾讯网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 2.50&lt;/strong&gt;&lt;span&gt;91%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;中国网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 1.80&lt;/strong&gt;&lt;span&gt;92%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;人民网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;人民网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 3.20&lt;/strong&gt;&lt;span&gt;90%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;新华网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;新华网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 全国&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 3.80&lt;/strong&gt;&lt;span&gt;89%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;新闻资讯&quot; data-media-portal=&quot;东方网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;东方网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 上海&lt;/div&gt;&lt;/div&gt;&lt;span&gt;新闻资讯&lt;/span&gt;&lt;strong&gt;¥ 2.50&lt;/strong&gt;&lt;span&gt;98%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;一小时&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;财经商业&quot; data-media-portal=&quot;中国经济网&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;中国经济网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 财经频道&lt;/div&gt;&lt;/div&gt;&lt;span&gt;财经商业&lt;/span&gt;&lt;strong&gt;¥ 3.20&lt;/strong&gt;&lt;span&gt;88%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;汽车网站&quot; data-media-portal=&quot;其他门户&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;太平洋汽车网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 汽车频道&lt;/div&gt;&lt;/div&gt;&lt;span&gt;汽车网站&lt;/span&gt;&lt;strong&gt;¥ 3.20&lt;/strong&gt;&lt;span&gt;87%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;健康医疗&quot; data-media-portal=&quot;其他门户&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;健康网&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 健康频道&lt;/div&gt;&lt;/div&gt;&lt;span&gt;健康医疗&lt;/span&gt;&lt;strong&gt;¥ 2.80&lt;/strong&gt;&lt;span&gt;86%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-row&quot; data-media-row data-media-channel=&quot;行业媒体&quot; data-media-portal=&quot;其他门户&quot;&gt;&lt;div&gt;&lt;div class=&quot;geo-media-name&quot;&gt;行业门户&lt;/div&gt;&lt;div class=&quot;geo-media-sub&quot;&gt;软文街媒体 · 行业频道&lt;/div&gt;&lt;/div&gt;&lt;span&gt;行业媒体&lt;/span&gt;&lt;strong&gt;¥ 3.20&lt;/strong&gt;&lt;span&gt;89%&lt;/span&gt;&lt;span class=&quot;geo-mini-badge&quot;&gt;当天&lt;/span&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;去发文&lt;/button&gt;&lt;/div&gt;
+                &lt;div class=&quot;geo-media-empty&quot; data-media-empty hidden&gt;没有找到符合条件的媒体平台，请调整关键词或筛选条件。&lt;/div&gt;
               &lt;/div&gt;
             &lt;/div&gt;
           &lt;/div&gt;
@@ -2896,12 +3012,34 @@ html&gt;body{padding:0}&lt;/style&gt;
         &lt;/div&gt;
 
         &lt;div class=&quot;drawer-section&quot;&gt;
-          &lt;div class=&quot;drawer-section-title&quot;&gt;选择发文平台 &lt;span&gt;可多选&lt;/span&gt;&lt;/div&gt;
-          &lt;div class=&quot;platform-select-grid&quot;&gt;
-            &lt;label class=&quot;platform-option&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;新浪网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-            &lt;label class=&quot;platform-option&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;中国网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-            &lt;label class=&quot;platform-option&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;东方网&quot; data-price=&quot;2.5&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;东方网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.50 / 篇&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-            &lt;label class=&quot;platform-option&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;行业门户&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;行业门户&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+          &lt;div class=&quot;drawer-section-title&quot;&gt;选择发文平台 &lt;span&gt;可多选 · &lt;span data-platform-visible-count&gt;13&lt;/span&gt; 个可选&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;platform-picker&quot; aria-label=&quot;发文平台筛选&quot;&gt;
+            &lt;div class=&quot;platform-picker-toolbar&quot;&gt;
+              &lt;label class=&quot;platform-search&quot; aria-label=&quot;搜索发文平台&quot;&gt;&lt;span&gt;⌕&lt;/span&gt;&lt;input type=&quot;search&quot; placeholder=&quot;搜索平台名称&quot; data-platform-search /&gt;&lt;/label&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;platform-filter-options&quot; aria-label=&quot;发文平台类型筛选&quot;&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-filter-option is-active&quot; data-platform-filter data-platform-filter-value=&quot;all&quot;&gt;不限&lt;/button&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;新闻资讯&quot;&gt;新闻资讯&lt;/button&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;财经商业&quot;&gt;财经商业&lt;/button&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;汽车网站&quot;&gt;汽车网站&lt;/button&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;健康医疗&quot;&gt;健康医疗&lt;/button&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;行业媒体&quot;&gt;行业媒体&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;platform-select-grid&quot;&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;新浪网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;网易&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;网易&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;凤凰网&quot; data-price=&quot;2.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;凤凰网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.20 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;搜狐网&quot; data-price=&quot;2.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;搜狐网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.20 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;腾讯网&quot; data-price=&quot;2.5&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;腾讯网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.50 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;中国网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;人民网&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;人民网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;新华网&quot; data-price=&quot;3.8&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;新华网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;东方网&quot; data-price=&quot;2.5&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;东方网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.50 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;财经商业&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;中国经济网&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;中国经济网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 财经商业&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;汽车网站&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;太平洋汽车网&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;太平洋汽车网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 汽车网站&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;健康医疗&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;健康网&quot; data-price=&quot;2.8&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;健康网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.80 / 篇 · 健康医疗&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;行业媒体&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;行业门户&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;行业门户&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 行业媒体&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+            &lt;/div&gt;
           &lt;/div&gt;
         &lt;/div&gt;
 
@@ -2915,6 +3053,17 @@ html&gt;body{padding:0}&lt;/style&gt;
       &lt;/div&gt;
       &lt;div class=&quot;drawer-foot&quot;&gt;&lt;div class=&quot;drawer-foot-note&quot;&gt;发布任务将通过软文街 API 提交&lt;br /&gt;成功后自动回写文章链接&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button primary drawer-submit&quot; data-submit&gt;确认一键发文&lt;/button&gt;&lt;/div&gt;
     &lt;/aside&gt;
+    &lt;div class=&quot;geo-batch-modal&quot; data-batch-modal hidden aria-label=&quot;批量搜索媒体平台&quot;&gt;
+      &lt;div class=&quot;geo-batch-card&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;batch-search-title&quot;&gt;
+        &lt;div class=&quot;geo-batch-head&quot;&gt;&lt;div class=&quot;geo-batch-title&quot; id=&quot;batch-search-title&quot;&gt;批量搜索&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-icon-button&quot; data-close-batch aria-label=&quot;关闭批量搜索&quot;&gt;×&lt;/button&gt;&lt;/div&gt;
+        &lt;div class=&quot;geo-batch-body&quot;&gt;
+          &lt;p&gt;可一次输入多个平台名称或关键词，每行一个。提交后会将结果带回媒体平台列表，并保留当前频道筛选。&lt;/p&gt;
+          &lt;textarea class=&quot;geo-batch-textarea&quot; data-batch-input placeholder=&quot;例如：&amp;#10;新浪网&amp;#10;健康医疗&amp;#10;汽车网站&quot;&gt;&lt;/textarea&gt;
+          &lt;div class=&quot;geo-batch-hint&quot;&gt;支持换行、逗号、顿号分隔，最多展示符合任意一个关键词的平台。&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;div class=&quot;geo-batch-foot&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button&quot; data-close-batch&gt;取消&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button primary&quot; data-apply-batch&gt;搜索&lt;/button&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/div&gt;
     &lt;div class=&quot;geo-toast&quot; data-toast role=&quot;status&quot; hidden&gt;发文任务已创建，状态已更新为发布中&lt;/div&gt;
   &lt;/div&gt;
 
@@ -2974,8 +3123,62 @@ html&gt;body{padding:0}&lt;/style&gt;
         if (cost) cost.textContent = total.toFixed(2);
       };
 
+      let recordStatus = &quot;all&quot;;
+      const applyRecordFilters = () =&gt; {
+        const search = one(&quot;[data-search]&quot;);
+        const query = search ? search.value.trim().toLowerCase() : &quot;&quot;;
+        all(&quot;.record-row&quot;).forEach((row) =&gt; {
+          const matchesStatus = recordStatus === &quot;all&quot; || row.dataset.status === recordStatus;
+          const matchesQuery = !query || row.innerText.toLowerCase().includes(query);
+          row.hidden = !(matchesStatus &amp;&amp; matchesQuery);
+        });
+      };
+
+      const mediaFilters = { channel: &quot;all&quot;, portal: &quot;all&quot; };
+      const splitSearchTerms = (value) =&gt; value.split(/[\n,，、]+/).map((term) =&gt; term.trim().toLowerCase()).filter(Boolean);
+      const applyMediaFilters = () =&gt; {
+        const search = one(&quot;[data-media-search]&quot;);
+        const terms = search ? splitSearchTerms(search.value) : [];
+        const rows = all(&quot;[data-media-row]&quot;);
+        let visibleCount = 0;
+        rows.forEach((row) =&gt; {
+          const text = row.innerText.toLowerCase();
+          const matchesQuery = terms.length === 0 || terms.some((term) =&gt; text.includes(term));
+          const matchesChannel = mediaFilters.channel === &quot;all&quot; || row.dataset.mediaChannel === mediaFilters.channel;
+          const matchesPortal = mediaFilters.portal === &quot;all&quot; || row.dataset.mediaPortal === mediaFilters.portal;
+          const visible = matchesQuery &amp;&amp; matchesChannel &amp;&amp; matchesPortal;
+          row.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+        const count = one(&quot;[data-media-result-count]&quot;);
+        const empty = one(&quot;[data-media-empty]&quot;);
+        if (count) count.textContent = String(visibleCount);
+        if (empty) empty.hidden = visibleCount !== 0;
+      };
+
+      const applyPlatformFilters = () =&gt; {
+        const search = one(&quot;[data-platform-search]&quot;);
+        const query = search ? search.value.trim().toLowerCase() : &quot;&quot;;
+        const activeFilter = one(&quot;[data-platform-filter].is-active&quot;);
+        const filterValue = activeFilter ? activeFilter.dataset.platformFilterValue : &quot;all&quot;;
+        const options = all(&quot;.platform-option&quot;);
+        let visibleCount = 0;
+        options.forEach((option) =&gt; {
+          const matchesQuery = !query || option.innerText.toLowerCase().includes(query);
+          const matchesFilter = filterValue === &quot;all&quot; || option.dataset.platformChannel === filterValue;
+          const visible = matchesQuery &amp;&amp; matchesFilter;
+          option.hidden = !visible;
+          if (visible) visibleCount += 1;
+        });
+        const count = one(&quot;[data-platform-visible-count]&quot;);
+        if (count) count.textContent = String(visibleCount);
+      };
+
+      const openBatchSearch = () =&gt; { const modal = one(&quot;[data-batch-modal]&quot;); if (modal) modal.hidden = false; };
+      const closeBatchSearch = () =&gt; { const modal = one(&quot;[data-batch-modal]&quot;); if (modal) modal.hidden = true; };
+
       all(&quot;[data-app-view]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; setAppView(button.dataset.appView)));
-      all(&quot;[data-page-tab]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; setPageTab(button.dataset.pageTab)));
+      all(&quot;[data-page-tab]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; { setPageTab(button.dataset.pageTab); if (button.dataset.pageTab === &quot;media&quot;) applyMediaFilters(); }));
       all(&quot;[data-open-drawer]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; openDrawer(button.dataset.openDrawer)));
       all(&quot;[data-close-drawer]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, closeDrawer));
       all(&quot;[data-mode]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; { setMode(button.dataset.mode); recalcCost(); }));
@@ -2983,18 +3186,46 @@ html&gt;body{padding:0}&lt;/style&gt;
 
       all(&quot;[data-status-filter]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; {
         all(&quot;[data-status-filter]&quot;).forEach((item) =&gt; item.classList.toggle(&quot;is-active&quot;, item === button));
-        const filter = button.dataset.statusFilter;
-        all(&quot;.record-row&quot;).forEach((row) =&gt; { row.hidden = filter !== &quot;all&quot; &amp;&amp; row.dataset.status !== filter; });
+        recordStatus = button.dataset.statusFilter;
+        applyRecordFilters();
       }));
 
-      const search = one(&quot;[data-search]&quot;);
-      if (search) search.addEventListener(&quot;input&quot;, () =&gt; {
-        const query = search.value.trim().toLowerCase();
-        all(&quot;.record-row&quot;).forEach((row) =&gt; { row.hidden = Boolean(query) &amp;&amp; !row.innerText.toLowerCase().includes(query); });
-      });
+      const recordSearch = one(&quot;[data-search]&quot;);
+      if (recordSearch) recordSearch.addEventListener(&quot;input&quot;, applyRecordFilters);
 
       const reset = one(&quot;.geo-button.ghost&quot;);
-      if (reset) reset.addEventListener(&quot;click&quot;, () =&gt; { if (search) search.value = &quot;&quot;; all(&quot;.record-row&quot;).forEach((row) =&gt; { row.hidden = false; }); all(&quot;[data-status-filter]&quot;).forEach((item) =&gt; item.classList.toggle(&quot;is-active&quot;, item.dataset.statusFilter === &quot;all&quot;)); });
+      if (reset) reset.addEventListener(&quot;click&quot;, () =&gt; { if (recordSearch) recordSearch.value = &quot;&quot;; recordStatus = &quot;all&quot;; all(&quot;[data-status-filter]&quot;).forEach((item) =&gt; item.classList.toggle(&quot;is-active&quot;, item.dataset.statusFilter === &quot;all&quot;)); applyRecordFilters(); });
+
+      all(&quot;[data-media-filter]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; {
+        const group = button.dataset.mediaFilter;
+        mediaFilters[group] = button.dataset.filterValue;
+        all(`[data-media-filter=&quot;${group}&quot;]`).forEach((item) =&gt; item.classList.toggle(&quot;is-active&quot;, item === button));
+        applyMediaFilters();
+      }));
+
+      const mediaSearch = one(&quot;[data-media-search]&quot;);
+      if (mediaSearch) {
+        mediaSearch.addEventListener(&quot;input&quot;, applyMediaFilters);
+        mediaSearch.addEventListener(&quot;keydown&quot;, (event) =&gt; { if (event.key === &quot;Enter&quot;) applyMediaFilters(); });
+      }
+      const mediaSearchButton = one(&quot;[data-media-search-button]&quot;);
+      if (mediaSearchButton) mediaSearchButton.addEventListener(&quot;click&quot;, applyMediaFilters);
+      all(&quot;[data-open-batch-search]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, openBatchSearch));
+      all(&quot;[data-close-batch]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, closeBatchSearch));
+      const applyBatch = one(&quot;[data-apply-batch]&quot;);
+      if (applyBatch) applyBatch.addEventListener(&quot;click&quot;, () =&gt; {
+        const input = one(&quot;[data-batch-input]&quot;);
+        if (mediaSearch &amp;&amp; input) mediaSearch.value = splitSearchTerms(input.value).join(&quot;、&quot;);
+        closeBatchSearch();
+        applyMediaFilters();
+      });
+
+      all(&quot;[data-platform-filter]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; {
+        all(&quot;[data-platform-filter]&quot;).forEach((item) =&gt; item.classList.toggle(&quot;is-active&quot;, item === button));
+        applyPlatformFilters();
+      }));
+      const platformSearch = one(&quot;[data-platform-search]&quot;);
+      if (platformSearch) platformSearch.addEventListener(&quot;input&quot;, applyPlatformFilters);
 
       const submit = one(&quot;[data-submit]&quot;);
       if (submit) submit.addEventListener(&quot;click&quot;, () =&gt; {
@@ -3009,6 +3240,9 @@ html&gt;body{padding:0}&lt;/style&gt;
       setPageTab(&quot;records&quot;);
       setMode(&quot;oneclick&quot;);
       recalcCost();
+      applyRecordFilters();
+      applyMediaFilters();
+      applyPlatformFilters();
     })();
   &lt;/script&gt;
 &lt;/div&gt;
