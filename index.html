@@ -2474,7 +2474,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     }
 
     #geo-publish-design .geo-table-wrap { overflow-x: auto; }
-    #geo-publish-design table { width: 100%; min-width: 960px; border-collapse: collapse; }
+    #geo-publish-design table { width: 100%; min-width: 1080px; border-collapse: collapse; }
     #geo-publish-design th,
     #geo-publish-design td { padding: 13px 12px; border-bottom: 1px solid var(--geo-border); text-align: left; vertical-align: middle; }
     #geo-publish-design th { background: var(--geo-surface-soft); color: var(--geo-text-soft); font-size: 11px; font-weight: 650; }
@@ -2486,6 +2486,8 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .geo-article-meta { margin-top: 5px; color: var(--geo-text-faint); font-size: 11px; }
     #geo-publish-design .geo-platform-cell { color: var(--geo-text); font-weight: 600; }
     #geo-publish-design .geo-platform-source { display: block; margin-top: 4px; color: var(--geo-text-faint); font-size: 10px; font-weight: 400; }
+    #geo-publish-design .geo-source-badge { display: inline-flex; align-items: center; padding: 4px 7px; border-radius: 6px; color: var(--geo-blue); background: var(--geo-blue-soft); font-size: 11px; white-space: nowrap; }
+    #geo-publish-design .geo-source-badge.external { color: var(--geo-orange); background: var(--geo-orange-soft); }
 
     #geo-publish-design .geo-badge {
       display: inline-flex;
@@ -2631,6 +2633,10 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .geo-search:focus-within { border-color: var(--geo-blue); box-shadow: 0 0 0 3px rgba(47, 107, 242, 0.1); }
     #geo-publish-design .drawer-input::placeholder,
     #geo-publish-design .drawer-textarea::placeholder { color: var(--geo-text-faint); }
+    #geo-publish-design .source-options { display: flex; gap: 8px; }
+    #geo-publish-design .source-option { display: flex; align-items: center; gap: 7px; flex: 1; min-height: 36px; padding: 0 10px; border: 1px solid var(--geo-border-strong); border-radius: 7px; color: var(--geo-text-soft); background: var(--geo-surface); cursor: pointer; font-size: 11px; }
+    #geo-publish-design .source-option:has(input:checked) { border-color: var(--geo-blue); color: var(--geo-blue); background: var(--geo-blue-soft); }
+    #geo-publish-design .source-option input { width: 14px; height: 14px; accent-color: var(--geo-blue); }
     #geo-publish-design .platform-select-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
     #geo-publish-design .platform-option { position: relative; display: flex; align-items: center; gap: 9px; min-height: 55px; padding: 9px 10px; border: 1px solid var(--geo-border); border-radius: 8px; background: var(--geo-surface); cursor: pointer; }
     #geo-publish-design .platform-option:has(input:checked) { border-color: var(--geo-blue); background: var(--geo-blue-soft); }
@@ -2769,6 +2775,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                     &lt;th&gt;文章&lt;/th&gt;
                     &lt;th&gt;发文平台&lt;/th&gt;
                     &lt;th&gt;品牌 / 产品&lt;/th&gt;
+                    &lt;th&gt;文章来源&lt;/th&gt;
                     &lt;th&gt;运营人员&lt;/th&gt;
                     &lt;th&gt;发文状态&lt;/th&gt;
                     &lt;th&gt;平台成本&lt;/th&gt;
@@ -2784,6 +2791,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                     &lt;/td&gt;
                     &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 新浪网&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10284&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;创维 / 护肤品&lt;/td&gt;
+                    &lt;td&gt;&lt;span class=&quot;geo-source-badge&quot;&gt;自有agent&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;李四&lt;/td&gt;
                     &lt;td&gt;&lt;span class=&quot;geo-badge success&quot;&gt;发布成功&lt;/span&gt;&lt;/td&gt;
                     &lt;td class=&quot;geo-cost&quot;&gt;¥ 1.80&lt;/td&gt;
@@ -2797,6 +2805,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                     &lt;/td&gt;
                     &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 中国网&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10279&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;森海塞尔 / 头戴耳机&lt;/td&gt;
+                    &lt;td&gt;&lt;span class=&quot;geo-source-badge external&quot;&gt;外部agent&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;王五&lt;/td&gt;
                     &lt;td&gt;&lt;span class=&quot;geo-badge processing&quot;&gt;发布中&lt;/span&gt;&lt;/td&gt;
                     &lt;td class=&quot;geo-cost&quot;&gt;¥ 1.80&lt;/td&gt;
@@ -2810,6 +2819,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                     &lt;/td&gt;
                     &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 东方网&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10251&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;SK-II / 抗老精华&lt;/td&gt;
+                    &lt;td&gt;&lt;span class=&quot;geo-source-badge&quot;&gt;自有agent&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;李四&lt;/td&gt;
                     &lt;td&gt;&lt;span class=&quot;geo-badge success&quot;&gt;发布成功&lt;/span&gt;&lt;/td&gt;
                     &lt;td class=&quot;geo-cost&quot;&gt;¥ 2.50&lt;/td&gt;
@@ -2823,6 +2833,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                     &lt;/td&gt;
                     &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 行业门户&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10237&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;方程豹 / 方程 S&lt;/td&gt;
+                    &lt;td&gt;&lt;span class=&quot;geo-source-badge&quot;&gt;自有agent&lt;/span&gt;&lt;/td&gt;
                     &lt;td&gt;赵六&lt;/td&gt;
                     &lt;td&gt;&lt;span class=&quot;geo-badge failed&quot;&gt;发布失败&lt;/span&gt;&lt;/td&gt;
                     &lt;td class=&quot;geo-cost&quot;&gt;¥ 3.20&lt;/td&gt;
@@ -3045,6 +3056,7 @@ html&gt;body{padding:0}&lt;/style&gt;
 
         &lt;div class=&quot;drawer-section&quot;&gt;
           &lt;div class=&quot;drawer-section-title&quot;&gt;成本归因字段 &lt;span&gt;提交时必填&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;drawer-field&quot;&gt;&lt;label&gt;文章来源 &lt;span class=&quot;field-tag&quot;&gt;必选&lt;/span&gt;&lt;/label&gt;&lt;div class=&quot;source-options&quot; role=&quot;radiogroup&quot; aria-label=&quot;文章来源&quot;&gt;&lt;label class=&quot;source-option&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;article-source&quot; value=&quot;自有agent&quot; checked /&gt;自有agent&lt;/label&gt;&lt;label class=&quot;source-option&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;article-source&quot; value=&quot;外部agent&quot; /&gt;外部agent&lt;/label&gt;&lt;/div&gt;&lt;/div&gt;
           &lt;div class=&quot;drawer-field&quot;&gt;&lt;label for=&quot;brand-product&quot;&gt;品牌 / 产品 &lt;span class=&quot;field-tag&quot;&gt;预留字段 · 运营填写&lt;/span&gt;&lt;/label&gt;&lt;input id=&quot;brand-product&quot; class=&quot;drawer-input&quot; placeholder=&quot;预留字段运营填品牌产品&quot; /&gt;&lt;/div&gt;
           &lt;div class=&quot;drawer-field&quot;&gt;&lt;label for=&quot;operator-name&quot;&gt;运营人员 &lt;span class=&quot;field-tag&quot;&gt;预留字段 · 运营填写&lt;/span&gt;&lt;/label&gt;&lt;input id=&quot;operator-name&quot; class=&quot;drawer-input&quot; placeholder=&quot;预留字段运营手动填运营名字&quot; /&gt;&lt;/div&gt;
         &lt;/div&gt;
