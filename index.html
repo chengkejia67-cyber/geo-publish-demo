@@ -1,17 +1,18 @@
 <!doctype html>
-<html lang="en" data-visualize-standalone>
+<html lang="zh-CN" data-visualize-standalone>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com https://persistent.oaistatic.com/plugins/visualize/charts/; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <title>Geo Publish Design</title>
-<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100dvh - 2rem)!important;margin:0 auto;border:0}
+@media(max-width:720px){body{padding:0}iframe{height:100dvh!important}}</style>
 
 </head>
 <body>
 <iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Geo Publish Design" data-srcdoc="&lt;!doctype html&gt;
-&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;html lang=&quot;zh-CN&quot; data-visualize-standalone&gt;
 &lt;head&gt;
 &lt;meta charset=&quot;utf-8&quot;&gt;
 &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
@@ -2185,7 +2186,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .geo-app {
       position: relative;
       overflow: hidden;
-      min-height: 820px;
+      min-height: 100vh;
       background: var(--geo-bg);
       border: 1px solid var(--geo-border);
       border-radius: 18px;
@@ -2584,7 +2585,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .platform-result-case { color: var(--geo-blue); white-space: nowrap; }
     #geo-publish-design .platform-result-empty { padding: 24px 14px; color: var(--geo-text-faint); text-align: center; font-size: 11px; }
 
-    #geo-publish-design .geo-batch-modal { position: absolute; z-index: 14; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(24, 35, 53, 0.32); }
+    #geo-publish-design .geo-batch-modal { position: fixed; z-index: 14; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(24, 35, 53, 0.32); }
     #geo-publish-design .geo-batch-card { width: min(520px, 100%); border: 1px solid var(--geo-border); border-radius: 14px; background: var(--geo-surface); box-shadow: 0 18px 48px rgba(31, 47, 72, 0.2); }
     #geo-publish-design .geo-batch-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 17px 18px 14px; border-bottom: 1px solid var(--geo-border); }
     #geo-publish-design .geo-batch-title { font-size: 15px; font-weight: 750; }
@@ -2632,13 +2633,13 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .history-title { color: var(--geo-text); font-size: 12px; font-weight: 650; }
     #geo-publish-design .history-meta { margin-top: 5px; color: var(--geo-text-faint); font-size: 10px; }
 
-    #geo-publish-design .geo-backdrop { position: absolute; z-index: 10; inset: 0; background: rgba(24, 35, 53, 0.3); }
-    #geo-publish-design .geo-drawer { position: absolute; z-index: 11; top: 0; right: 0; bottom: 0; display: flex; width: min(480px, 100%); flex-direction: column; border-left: 1px solid var(--geo-border); background: var(--geo-surface); box-shadow: -20px 0 42px rgba(31, 47, 72, 0.16); }
+    #geo-publish-design .geo-backdrop { position: fixed; z-index: 10; inset: 0; background: rgba(24, 35, 53, 0.3); }
+    #geo-publish-design .geo-drawer { position: fixed; z-index: 11; top: 0; right: 0; bottom: 0; display: flex; width: min(660px, 100%); flex-direction: column; border-left: 1px solid var(--geo-border); background: var(--geo-surface); box-shadow: -20px 0 42px rgba(31, 47, 72, 0.16); }
     #geo-publish-design .drawer-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 18px 20px 15px; border-bottom: 1px solid var(--geo-border); }
     #geo-publish-design .drawer-title { font-size: 17px; font-weight: 750; }
     #geo-publish-design .drawer-subtitle { margin-top: 4px; color: var(--geo-text-soft); font-size: 11px; }
     #geo-publish-design .geo-icon-button { width: 31px; height: 31px; border: 1px solid var(--geo-border); border-radius: 7px; color: var(--geo-text-soft); font-size: 18px; line-height: 1; }
-    #geo-publish-design .drawer-body { min-height: 0; padding: 16px 20px 20px; overflow: auto; }
+    #geo-publish-design .drawer-body { flex: 1; min-height: 0; padding: 16px 22px 20px; overflow: auto; overscroll-behavior: contain; }
     #geo-publish-design .geo-mode-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; margin-bottom: 16px; padding: 4px; border-radius: 9px; background: var(--geo-surface-soft); }
     #geo-publish-design .geo-mode-tab { padding: 9px 8px; border-radius: 7px; font-size: 12px; font-weight: 650; }
     #geo-publish-design .geo-mode-tab.is-active { color: var(--geo-blue); background: var(--geo-surface); box-shadow: 0 2px 7px rgba(40, 58, 87, 0.08); }
@@ -2646,8 +2647,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .drawer-section-title { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; color: var(--geo-text); font-size: 12px; font-weight: 700; }
     #geo-publish-design .drawer-section-title span { color: var(--geo-text-faint); font-size: 10px; font-weight: 400; }
     #geo-publish-design .article-source { padding: 12px; border: 1px solid #dbe7ff; border-radius: 9px; background: var(--geo-blue-soft); }
-    #geo-publish-design .article-source-label { color: var(--geo-blue); font-size: 10px; font-weight: 700; }
-    #geo-publish-design .article-source-title { margin-top: 6px; color: var(--geo-text); font-size: 12px; font-weight: 650; line-height: 1.45; }
+    #geo-publish-design .article-source-title { margin: 0; color: var(--geo-text); font-size: 12px; font-weight: 650; line-height: 1.45; }
     #geo-publish-design .article-source-meta { margin-top: 6px; color: var(--geo-text-soft); font-size: 10px; }
     #geo-publish-design .drawer-field { margin-bottom: 12px; }
     #geo-publish-design .drawer-field:last-child { margin-bottom: 0; }
@@ -2667,15 +2667,65 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .source-option { display: flex; align-items: center; gap: 7px; flex: 1; min-height: 36px; padding: 0 10px; border: 1px solid var(--geo-border-strong); border-radius: 7px; color: var(--geo-text-soft); background: var(--geo-surface); cursor: pointer; font-size: 11px; }
     #geo-publish-design .source-option:has(input:checked) { border-color: var(--geo-blue); color: var(--geo-blue); background: var(--geo-blue-soft); }
     #geo-publish-design .source-option input { width: 14px; height: 14px; accent-color: var(--geo-blue); }
-    #geo-publish-design .drawer-cost { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid var(--geo-border); border-radius: 8px; background: var(--geo-surface-soft); }
-    #geo-publish-design .drawer-cost-label { color: var(--geo-text-soft); font-size: 11px; }
-    #geo-publish-design .drawer-cost-value { color: var(--geo-text); font-size: 15px; font-weight: 750; }
-    #geo-publish-design .drawer-cost-value small { margin-left: 4px; color: var(--geo-text-faint); font-size: 10px; font-weight: 400; }
+    #geo-publish-design .geo-drawer { line-height: 1.5; }
+    #geo-publish-design .geo-drawer:focus { outline: none; }
+    #geo-publish-design .drawer-head, #geo-publish-design .drawer-foot { flex: none; }
+    #geo-publish-design .drawer-section { margin-bottom: 20px; }
+    #geo-publish-design .drawer-section-title { font-size: 14px; margin-bottom: 10px; }
+    #geo-publish-design .drawer-section-title span { font-size: 11px; color: var(--geo-text-soft); }
+    #geo-publish-design .draft-tools { display: grid; grid-template-columns: minmax(0,1fr) 116px; gap: 10px; margin-bottom: 10px; }
+    #geo-publish-design .draft-tools .geo-search { min-width: 0; color: var(--geo-text-faint); }
+    #geo-publish-design .draft-tools input, #geo-publish-design .platform-search input { min-width: 0; font-size: 12px; }
+    #geo-publish-design .draft-tools svg, #geo-publish-design .platform-search svg { flex: none; color: var(--geo-text-faint); }
+    #geo-publish-design .draft-tools select { color: var(--geo-text); cursor: pointer; }
+    #geo-publish-design .draft-list, #geo-publish-design .draft-empty { border: 1px solid var(--geo-border); border-radius: 10px; }
+    #geo-publish-design .draft-list { max-height: clamp(184px, 36vh, 326px); overflow: auto; scrollbar-width: thin; }
+    #geo-publish-design .draft-option { display: grid; grid-template-columns: 16px minmax(0,1fr) auto; align-items: center; gap: 12px; cursor: pointer; padding: 12px 14px; }
+    #geo-publish-design .draft-option + .draft-option { border-top: 1px solid var(--geo-border); }
+    #geo-publish-design .draft-option:hover, #geo-publish-design .draft-option:focus-within { background: var(--geo-blue-soft); }
+    #geo-publish-design .draft-option input { margin: 0; width: 16px; height: 16px; accent-color: var(--geo-blue); cursor: pointer; }
+    #geo-publish-design .draft-option:hover .history-title { color: var(--geo-blue); }
+    #geo-publish-design .history-title, #geo-publish-design .article-source-title { display: block; font-size: 13px; line-height: 1.5; font-weight: 600; overflow-wrap: anywhere; }
+    #geo-publish-design .history-meta, #geo-publish-design .article-source-meta { display: block; margin-top: 4px; color: var(--geo-text-soft); font-size: 11px; line-height: 1.5; }
+    #geo-publish-design .history-row &gt; :first-child { flex: 1; min-width: 0; }
+    #geo-publish-design .history-row &gt; button { flex: none; }
+    #geo-publish-design .draft-list .geo-badge, #geo-publish-design .creation-history .geo-badge, #geo-publish-design .draft-summary .geo-badge { min-width: 68px; justify-content: center; font-weight: 500; line-height: 1.5; }
+    #geo-publish-design .geo-badge.unsent { color: var(--geo-text-soft); background: light-dark(#f2f4f8, #303846); }
+    #geo-publish-design .geo-badge.unsent::before { content: &quot;&quot;; width: 5px; height: 5px; border-radius: 50%; background: var(--geo-text-faint); }
+    #geo-publish-design .geo-badge.success { color: light-dark(#13794e,#6bd6a2); }
+    #geo-publish-design .draft-empty { padding: 32px 10px; text-align: center; color: var(--geo-text-soft); font-size: 12px; }
+    #geo-publish-design .draft-empty button { margin-left: 10px; }
+    #geo-publish-design .draft-summary { display: flex; align-items: flex-start; gap: 10px; justify-content: space-between; }
+    #geo-publish-design .draft-summary &gt; :first-child { min-width: 0; overflow-wrap: anywhere; }
+    #geo-publish-design .draft-past { margin: 8px 0 0; color: var(--geo-text-soft); font-size: 11px; }
+    #geo-publish-design .article-source { padding: 14px 15px; border-color: color-mix(in srgb, var(--geo-blue) 25%, var(--geo-surface)); }
+    #geo-publish-design .article-source summary, #geo-publish-design [data-change-draft] { cursor: pointer; color: var(--geo-blue); font-size: 12px; font-weight: 500; }
+    #geo-publish-design .article-source summary { margin-top: 9px; width: fit-content; }
+    #geo-publish-design .draft-body { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--geo-border-strong); font-size: 13px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
+    #geo-publish-design .draft-dialog { width: min(560px, 92vw); max-height: 80vh; padding: 0; border: 1px solid var(--geo-border); background: var(--geo-surface); color: var(--geo-text); border-radius: 14px; }
+    #geo-publish-design .draft-dialog::backdrop { background: rgba(24,35,53,.32); }
+    #geo-publish-design .draft-detail { padding: 20px; font-size: 14px; }
+    #geo-publish-design .chosen-media { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+    #geo-publish-design .chosen-media button { background: var(--geo-blue-soft); border-radius: 6px; padding: 5px 8px; font-size: 11px; color: var(--geo-blue); cursor: pointer; }
+    #geo-publish-design .platform-result-table .platform-col-select { position: sticky; left: 0; z-index: 1; background: var(--geo-surface); }
+    #geo-publish-design .platform-result-table th.platform-col-select { z-index: 3; background: var(--geo-surface-soft); }
+    #geo-publish-design .platform-result-row:has(input:checked), #geo-publish-design .platform-result-row:has(input:checked) td.platform-col-select { background: var(--geo-blue-soft); }
+    #geo-publish-design .platform-result-table th, #geo-publish-design .platform-result-table td { font-size: 11px; }
+    #geo-publish-design .platform-filter-options .geo-filter-option { font-size: 11px; }
+    #geo-publish-design .drawer-foot .drawer-submit { min-height: 38px; font-size: 13px; }
+    #geo-publish-design .drawer-submit:disabled { cursor: not-allowed; background: light-dark(#dce5fb,#304366); color: light-dark(#526995,#aebfde); border-color: transparent; box-shadow: none; }
+    #geo-publish-design .drawer-foot-note .cost-line { display: flex; gap: 3px; align-items: baseline; color: var(--geo-text-soft); font-size: 12px; }
+    #geo-publish-design .cost-line strong { color: var(--geo-text); }
+    #geo-publish-design .cost-line &gt; span { margin-left: 12px; }
+    #geo-publish-design .cost-line b { font-size: 16px; color: var(--geo-text); font-variant-numeric: tabular-nums; }
+    #geo-publish-design [data-next-step] { margin-top: 2px; font-size: 11px; color: var(--geo-text-soft); }
+    #geo-publish-design [data-next-step].warning { color: var(--geo-red); }
+    #geo-publish-design .drawer-input[aria-invalid=&quot;true&quot;], #geo-publish-design .drawer-textarea[aria-invalid=&quot;true&quot;] { border-color: var(--geo-red); }
     #geo-publish-design .drawer-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 20px; border-top: 1px solid var(--geo-border); background: var(--geo-surface); }
     #geo-publish-design .drawer-foot-note { color: var(--geo-text-faint); font-size: 10px; line-height: 1.45; }
     #geo-publish-design .drawer-submit { flex: none; min-width: 126px; }
 
-    #geo-publish-design .geo-toast { position: absolute; z-index: 20; top: 22px; left: 50%; transform: translateX(-50%); padding: 10px 14px; border: 1px solid #ccebd9; border-radius: 8px; background: var(--geo-green-soft); color: var(--geo-green); box-shadow: 0 8px 20px rgba(31, 89, 59, 0.13); font-size: 12px; font-weight: 650; }
+    #geo-publish-design .geo-toast { position: fixed; z-index: 20; top: 22px; left: 50%; transform: translateX(-50%); padding: 10px 14px; border: 1px solid #ccebd9; border-radius: 8px; background: var(--geo-green-soft); color: var(--geo-green); box-shadow: 0 8px 20px rgba(31, 89, 59, 0.13); font-size: 12px; font-weight: 650; }
 
     @media (max-width: 920px) {
       #geo-publish-design .creation-summary { grid-template-columns: repeat(3, 1fr); }
@@ -2686,7 +2736,7 @@ html&gt;body{padding:0}&lt;/style&gt;
     }
 
     @media (max-width: 700px) {
-      #geo-publish-design .geo-app { min-height: 760px; border-radius: 12px; }
+      #geo-publish-design .geo-app { min-height: 100vh; border-radius: 0; }
       #geo-publish-design .geo-brand-row { align-items: flex-start; flex-direction: column; padding: 16px; }
       #geo-publish-design .geo-top-actions { width: 100%; justify-content: space-between; }
       #geo-publish-design .geo-nav-row,
@@ -2703,8 +2753,24 @@ html&gt;body{padding:0}&lt;/style&gt;
       #geo-publish-design .creation-output { min-height: auto; }
       #geo-publish-design .article-ready-top { flex-direction: column; }
       #geo-publish-design .platform-result-scroll { max-height: 260px; }
-      #geo-publish-design .drawer-foot { align-items: flex-start; flex-direction: column; }
-      #geo-publish-design .drawer-submit { width: 100%; }
+      #geo-publish-design .drawer-head, #geo-publish-design .drawer-foot { padding: 12px 14px; gap: 8px; }
+      #geo-publish-design .drawer-body { padding: 12px 14px; }
+      #geo-publish-design .drawer-foot .drawer-submit { min-width: 102px; padding: 0 10px; font-size: 12px; }
+      #geo-publish-design .draft-tools { grid-template-columns: minmax(0,1fr) 98px; gap: 6px; }
+      #geo-publish-design .draft-option { gap: 8px; padding: 11px 9px; }
+      #geo-publish-design .history-row { padding: 12px 10px; gap: 8px; }
+      #geo-publish-design .history-title { font-size: 12px; }
+      #geo-publish-design .history-meta { font-size: 10px; }
+      #geo-publish-design .draft-list { max-height: 39vh; }
+      #geo-publish-design .cost-line &gt; span { margin-left: 4px; }
+      #geo-publish-design .cost-line b { font-size: 14px; }
+      #geo-publish-design .drawer-foot-note .cost-line { flex-wrap: wrap; font-size: 11px; }
+      #geo-publish-design .geo-toast { width: max-content; max-width: 90%; }
+      #geo-publish-design .draft-list .geo-badge, #geo-publish-design .creation-history .geo-badge { min-width: 60px; font-size: 10px; padding: 4px 5px; }
+      #geo-publish-design .draft-option .history-title { text-wrap: pretty; }
+      #geo-publish-design .platform-result-table .platform-col-select { width: 40px; }
+      #geo-publish-design .platform-result-table .platform-col-name { width: 110px; }
+      #geo-publish-design .platform-result-table .platform-col-price { width: 73px; }
       #geo-publish-design .geo-platform-searchbar { align-items: stretch; flex-wrap: wrap; }
       #geo-publish-design .geo-platform-search { min-width: 100%; }
       #geo-publish-design .geo-search-primary,
@@ -2726,7 +2792,7 @@ html&gt;body{padding:0}&lt;/style&gt;
           &lt;/div&gt;
         &lt;/div&gt;
         &lt;div class=&quot;geo-top-actions&quot;&gt;
-          &lt;span class=&quot;geo-connection&quot;&gt;软文街 API 已连接&lt;/span&gt;
+          &lt;span class=&quot;geo-connection&quot;&gt;软文街 · 演示模式&lt;/span&gt;
           &lt;span class=&quot;geo-balance&quot;&gt;平台余额 ¥ 2,480&lt;/span&gt;
           &lt;span&gt;运营中心&lt;/span&gt;
         &lt;/div&gt;
@@ -2761,7 +2827,7 @@ html&gt;body{padding:0}&lt;/style&gt;
           &lt;div&gt;
             &lt;div class=&quot;geo-breadcrumb&quot;&gt;创作平台 / 发文管理&lt;/div&gt;
             &lt;h1 class=&quot;geo-page-title&quot;&gt;发文管理&lt;/h1&gt;
-            &lt;div class=&quot;geo-page-description&quot;&gt;文章生成后可直接发文，也可以手动填写文章内容并统一监控发布结果。&lt;/div&gt;
+            &lt;div class=&quot;geo-page-description&quot;&gt;从历史成稿中选择文章，或自主录入内容，在这里跟进各平台的发布结果。&lt;/div&gt;
           &lt;/div&gt;
           &lt;div class=&quot;geo-actions&quot;&gt;
             &lt;button type=&quot;button&quot; class=&quot;geo-button&quot; data-open-drawer=&quot;manual&quot;&gt;自主发文&lt;/button&gt;
@@ -2778,10 +2844,10 @@ html&gt;body{padding:0}&lt;/style&gt;
           &lt;div data-page-panel=&quot;records&quot;&gt;
             &lt;div class=&quot;geo-toolbar&quot;&gt;
               &lt;div class=&quot;geo-filter-row&quot; aria-label=&quot;发文状态筛选&quot;&gt;
-                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter is-active&quot; data-status-filter=&quot;all&quot;&gt;全部 26&lt;/button&gt;
-                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter&quot; data-status-filter=&quot;processing&quot;&gt;发布中 3&lt;/button&gt;
-                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter&quot; data-status-filter=&quot;success&quot;&gt;发布成功 20&lt;/button&gt;
-                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter&quot; data-status-filter=&quot;failed&quot;&gt;发布失败 3&lt;/button&gt;
+                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter is-active&quot; data-status-filter=&quot;all&quot;&gt;全部&lt;/button&gt;
+                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter&quot; data-status-filter=&quot;processing&quot;&gt;发布中&lt;/button&gt;
+                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter&quot; data-status-filter=&quot;success&quot;&gt;发布成功&lt;/button&gt;
+                &lt;button type=&quot;button&quot; class=&quot;geo-status-filter&quot; data-status-filter=&quot;failed&quot;&gt;发布失败&lt;/button&gt;
               &lt;/div&gt;
               &lt;div class=&quot;geo-toolbar-right&quot;&gt;
                 &lt;label class=&quot;geo-search&quot; aria-label=&quot;搜索文章&quot;&gt;
@@ -2806,64 +2872,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                     &lt;th&gt;操作&lt;/th&gt;
                   &lt;/tr&gt;
                 &lt;/thead&gt;
-                &lt;tbody&gt;
-                  &lt;tr class=&quot;record-row&quot; data-status=&quot;success&quot;&gt;
-                    &lt;td class=&quot;geo-article-cell&quot;&gt;
-                      &lt;div class=&quot;geo-article-title&quot;&gt;补水效果好的面膜有哪些？多品牌保湿面膜推荐&lt;/div&gt;
-                      &lt;div class=&quot;geo-article-meta&quot;&gt;生文后一键发文 · 2026-12-24 10:18&lt;/div&gt;
-                    &lt;/td&gt;
-                    &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 新浪网&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10284&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;创维 / 护肤品&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-source-badge&quot;&gt;自有agent&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;李四&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-badge success&quot;&gt;发布成功&lt;/span&gt;&lt;/td&gt;
-                    &lt;td class=&quot;geo-cost&quot;&gt;¥ 1.80&lt;/td&gt;
-                    &lt;td&gt;&lt;a href=&quot;#&quot; class=&quot;geo-link&quot;&gt;查看文章 ↗&lt;/a&gt;&lt;/td&gt;
-                    &lt;td&gt;&lt;div class=&quot;geo-row-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot;&gt;详情&lt;/button&gt;&lt;/div&gt;&lt;/td&gt;
-                  &lt;/tr&gt;
-                  &lt;tr class=&quot;record-row&quot; data-status=&quot;processing&quot;&gt;
-                    &lt;td class=&quot;geo-article-cell&quot;&gt;
-                      &lt;div class=&quot;geo-article-title&quot;&gt;开放式与封闭式头戴耳机怎么选？&lt;/div&gt;
-                      &lt;div class=&quot;geo-article-meta&quot;&gt;自主发文 · 2026-12-24 09:52&lt;/div&gt;
-                    &lt;/td&gt;
-                    &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 中国网&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10279&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;森海塞尔 / 头戴耳机&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-source-badge external&quot;&gt;外部agent&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;王五&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-badge processing&quot;&gt;发布中&lt;/span&gt;&lt;/td&gt;
-                    &lt;td class=&quot;geo-cost&quot;&gt;¥ 1.80&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-muted&quot;&gt;等待返回&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;&lt;div class=&quot;geo-row-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot;&gt;刷新&lt;/button&gt;&lt;/div&gt;&lt;/td&gt;
-                  &lt;/tr&gt;
-                  &lt;tr class=&quot;record-row&quot; data-status=&quot;success&quot;&gt;
-                    &lt;td class=&quot;geo-article-cell&quot;&gt;
-                      &lt;div class=&quot;geo-article-title&quot;&gt;高端抗老成分盘点：视黄醇、胜肽与玻色因&lt;/div&gt;
-                      &lt;div class=&quot;geo-article-meta&quot;&gt;生文后一键发文 · 2026-12-23 18:06&lt;/div&gt;
-                    &lt;/td&gt;
-                    &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 东方网&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10251&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;SK-II / 抗老精华&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-source-badge&quot;&gt;自有agent&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;李四&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-badge success&quot;&gt;发布成功&lt;/span&gt;&lt;/td&gt;
-                    &lt;td class=&quot;geo-cost&quot;&gt;¥ 2.50&lt;/td&gt;
-                    &lt;td&gt;&lt;a href=&quot;#&quot; class=&quot;geo-link&quot;&gt;查看文章 ↗&lt;/a&gt;&lt;/td&gt;
-                    &lt;td&gt;&lt;div class=&quot;geo-row-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot;&gt;详情&lt;/button&gt;&lt;/div&gt;&lt;/td&gt;
-                  &lt;/tr&gt;
-                  &lt;tr class=&quot;record-row&quot; data-status=&quot;failed&quot;&gt;
-                    &lt;td class=&quot;geo-article-cell&quot;&gt;
-                      &lt;div class=&quot;geo-article-title&quot;&gt;20 万级纯电轿跑选购指南&lt;/div&gt;
-                      &lt;div class=&quot;geo-article-meta&quot;&gt;生文后一键发文 · 2026-12-23 16:40&lt;/div&gt;
-                    &lt;/td&gt;
-                    &lt;td class=&quot;geo-platform-cell&quot;&gt;软文街 · 行业门户&lt;span class=&quot;geo-platform-source&quot;&gt;接口任务 SWJ-10237&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;方程豹 / 方程 S&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-source-badge&quot;&gt;自有agent&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;赵六&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-badge failed&quot;&gt;发布失败&lt;/span&gt;&lt;/td&gt;
-                    &lt;td class=&quot;geo-cost&quot;&gt;¥ 3.20&lt;/td&gt;
-                    &lt;td&gt;&lt;span class=&quot;geo-muted&quot;&gt;—&lt;/span&gt;&lt;/td&gt;
-                    &lt;td&gt;&lt;div class=&quot;geo-row-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action danger&quot; data-open-drawer=&quot;oneclick&quot;&gt;重试&lt;/button&gt;&lt;/div&gt;&lt;/td&gt;
-                  &lt;/tr&gt;
-                &lt;/tbody&gt;
+                &lt;tbody data-records&gt;&lt;/tbody&gt;
               &lt;/table&gt;
             &lt;/div&gt;
           &lt;/div&gt;
@@ -2871,7 +2880,7 @@ html&gt;body{padding:0}&lt;/style&gt;
           &lt;div data-page-panel=&quot;media&quot; hidden&gt;
             &lt;div class=&quot;geo-platform-content&quot;&gt;
               &lt;div class=&quot;geo-platform-intro&quot;&gt;
-                &lt;p&gt;已接入软文街 API，可按频道类型和综合门户筛选媒体平台。&lt;/p&gt;
+                &lt;p&gt;按频道类型和综合门户筛选媒体平台，以下为演示数据。&lt;/p&gt;
               &lt;/div&gt;
               &lt;div class=&quot;geo-platform-searchbar&quot; aria-label=&quot;媒体平台搜索&quot;&gt;
                 &lt;label class=&quot;geo-platform-search&quot; aria-label=&quot;搜索媒体平台&quot;&gt;&lt;span&gt;⌕&lt;/span&gt;&lt;input type=&quot;search&quot; placeholder=&quot;请输入平台名称或关键词&quot; data-media-search /&gt;&lt;/label&gt;
@@ -3001,16 +3010,18 @@ html&gt;body{padding:0}&lt;/style&gt;
               &lt;div class=&quot;article-ready&quot;&gt;
                 &lt;div class=&quot;article-ready-top&quot;&gt;
                   &lt;div&gt;&lt;div class=&quot;article-label&quot;&gt;GEO 文章 · 生成完成&lt;/div&gt;&lt;div class=&quot;article-title&quot;&gt;补水效果好的面膜有哪些？多品牌保湿面膜推荐&lt;/div&gt;&lt;div class=&quot;article-meta&quot;&gt;创作时间 2026-12-24 10:18 · 预计阅读 6 分钟&lt;/div&gt;&lt;/div&gt;
-                  &lt;div class=&quot;article-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button&quot; data-open-drawer=&quot;oneclick&quot;&gt;一键发文&lt;/button&gt;&lt;/div&gt;
+                  &lt;div class=&quot;article-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button&quot; data-open-drawer=&quot;oneclick&quot; data-draft-id=&quot;mask&quot; data-from-preview&gt;一键发文&lt;/button&gt;&lt;/div&gt;
                 &lt;/div&gt;
                 &lt;div class=&quot;article-body&quot;&gt;&lt;p&gt;想要改善干燥、紧绷和起皮，补水型面膜通常是护肤流程中的高频选择。挑选时可以先看补水成分，再结合肤质、使用频率和预算进行判断。&lt;/p&gt;&lt;p&gt;文章会从成分、肤感、适用人群和价格区间几个维度梳理多款保湿面膜，帮助用户快速找到更适合自己的产品。&lt;/p&gt;&lt;/div&gt;
                 &lt;div class=&quot;article-callout&quot;&gt;文章生成完成后，点击“一键发文”即可选择媒体平台。提交后会在“发文管理”中持续展示发布状态、平台成本与文章链接。&lt;/div&gt;
               &lt;/div&gt;
             &lt;/div&gt;
             &lt;div class=&quot;creation-card creation-history&quot;&gt;
-              &lt;div class=&quot;creation-card-head&quot;&gt;&lt;div&gt;&lt;div class=&quot;creation-card-title&quot;&gt;历史成稿&lt;/div&gt;&lt;div class=&quot;creation-card-caption&quot;&gt;来自 MySQL · 已显示 9 篇，共 9 篇&lt;/div&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button&quot;&gt;刷新&lt;/button&gt;&lt;/div&gt;
-              &lt;div class=&quot;history-row&quot;&gt;&lt;div&gt;&lt;div class=&quot;history-title&quot;&gt;高端抗老成分盘点：视黄醇、胜肽、玻色因&lt;/div&gt;&lt;div class=&quot;history-meta&quot;&gt;2026-12-21 18:02 · SK-II · 选购指南型&lt;/div&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;发文&lt;/button&gt;&lt;/div&gt;
-              &lt;div class=&quot;history-row&quot;&gt;&lt;div&gt;&lt;div class=&quot;history-title&quot;&gt;20 万级方程 S 纯电轿跑选购指南&lt;/div&gt;&lt;div class=&quot;history-meta&quot;&gt;2026-11-24 17:39 · 方程豹 · 选购指南型&lt;/div&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-open-drawer=&quot;oneclick&quot;&gt;发文&lt;/button&gt;&lt;/div&gt;
+              &lt;div class=&quot;creation-card-head&quot;&gt;
+                &lt;div class=&quot;creation-card-title&quot;&gt;历史成稿&lt;/div&gt;
+                &lt;span class=&quot;creation-card-caption&quot; data-creation-count&gt;&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div data-creation-history&gt;&lt;/div&gt;
             &lt;/div&gt;
           &lt;/div&gt;
         &lt;/div&gt;
@@ -3018,9 +3029,9 @@ html&gt;body{padding:0}&lt;/style&gt;
     &lt;/section&gt;
 
     &lt;div class=&quot;geo-backdrop&quot; data-close-drawer hidden&gt;&lt;/div&gt;
-    &lt;aside class=&quot;geo-drawer&quot; data-drawer hidden aria-label=&quot;发文表单&quot;&gt;
+    &lt;aside class=&quot;geo-drawer&quot; data-drawer hidden role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-label=&quot;发文表单&quot; tabindex=&quot;-1&quot;&gt;
       &lt;div class=&quot;drawer-head&quot;&gt;
-        &lt;div&gt;&lt;div class=&quot;drawer-title&quot; data-drawer-title&gt;一键发文&lt;/div&gt;&lt;div class=&quot;drawer-subtitle&quot;&gt;选择媒体平台并补充运营归因字段&lt;/div&gt;&lt;/div&gt;
+        &lt;div&gt;&lt;div class=&quot;drawer-title&quot; data-drawer-title&gt;一键发文&lt;/div&gt;&lt;div class=&quot;drawer-subtitle&quot;&gt;演示模式 · 不会实际发文或扣费&lt;/div&gt;&lt;/div&gt;
         &lt;button type=&quot;button&quot; class=&quot;geo-icon-button&quot; data-close-drawer aria-label=&quot;关闭&quot;&gt;×&lt;/button&gt;
       &lt;/div&gt;
       &lt;div class=&quot;drawer-body&quot;&gt;
@@ -3030,10 +3041,47 @@ html&gt;body{padding:0}&lt;/style&gt;
         &lt;/div&gt;
 
         &lt;div class=&quot;publish-panel&quot; data-publish-panel=&quot;oneclick&quot;&gt;
-          &lt;div class=&quot;drawer-section&quot;&gt;
-            &lt;div class=&quot;drawer-section-title&quot;&gt;当前文章 &lt;span&gt;来自文章预览&lt;/span&gt;&lt;/div&gt;
-            &lt;div class=&quot;article-source&quot;&gt;&lt;div class=&quot;article-source-label&quot;&gt;GEO 文章 · 已生成&lt;/div&gt;&lt;div class=&quot;article-source-title&quot;&gt;补水效果好的面膜有哪些？多品牌保湿面膜推荐&lt;/div&gt;&lt;div class=&quot;article-source-meta&quot;&gt;正文已带入 · 可在提交前返回创作平台修改&lt;/div&gt;&lt;/div&gt;
-          &lt;/div&gt;
+          &lt;section class=&quot;drawer-section&quot; data-draft-picker aria-labelledby=&quot;draft-heading&quot;&gt;
+            &lt;div class=&quot;drawer-section-title&quot; id=&quot;draft-heading&quot;&gt;
+              选择历史成稿
+              &lt;span data-draft-count aria-live=&quot;polite&quot;&gt;&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;draft-tools&quot;&gt;
+              &lt;label class=&quot;geo-search&quot;&gt;
+                &lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;10.5&quot; cy=&quot;10.5&quot; r=&quot;7.2&quot;/&gt;&lt;path d=&quot;m16 16 5 5&quot;/&gt;&lt;/svg&gt;
+                &lt;input type=&quot;search&quot; placeholder=&quot;搜索文章标题或品牌&quot; aria-label=&quot;搜索文章标题或品牌&quot; data-draft-search /&gt;
+              &lt;/label&gt;
+              &lt;select class=&quot;creation-select&quot; aria-label=&quot;筛选发文状态&quot; data-draft-filter&gt;
+                &lt;option value=&quot;all&quot;&gt;全部状态&lt;/option&gt;
+                &lt;option value=&quot;unsent&quot;&gt;未发文&lt;/option&gt;
+                &lt;option value=&quot;success&quot;&gt;已发文&lt;/option&gt;
+                &lt;option value=&quot;processing&quot;&gt;发布中&lt;/option&gt;
+                &lt;option value=&quot;failed&quot;&gt;发布失败&lt;/option&gt;
+              &lt;/select&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;draft-list&quot; data-draft-list role=&quot;radiogroup&quot; aria-label=&quot;历史成稿&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;draft-empty&quot; hidden data-draft-empty&gt;没有符合条件的历史成稿&lt;button class=&quot;geo-row-action&quot; type=&quot;button&quot; data-reset-drafts&gt;清空筛选&lt;/button&gt;&lt;/div&gt;
+          &lt;/section&gt;
+          &lt;section class=&quot;drawer-section&quot; data-draft-selected hidden&gt;
+            &lt;div class=&quot;drawer-section-title&quot;&gt;
+              &lt;strong data-selected-heading&gt;已选文章&lt;/strong&gt;
+              &lt;button type=&quot;button&quot; class=&quot;geo-row-action&quot; data-change-draft&gt;重新选择&lt;/button&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;article-source&quot;&gt;
+              &lt;div class=&quot;draft-summary&quot;&gt;
+                &lt;div&gt;
+                  &lt;div class=&quot;article-source-title&quot; data-draft-title&gt;&lt;/div&gt;
+                  &lt;div class=&quot;article-source-meta&quot; data-draft-meta&gt;&lt;/div&gt;
+                &lt;/div&gt;
+                &lt;span data-draft-badge&gt;&lt;/span&gt;
+              &lt;/div&gt;
+              &lt;div class=&quot;draft-past&quot; data-past-media hidden&gt;&lt;/div&gt;
+              &lt;details data-draft-preview&gt;
+                &lt;summary&gt;预览正文&lt;/summary&gt;
+                &lt;div class=&quot;draft-body&quot; data-draft-body&gt;&lt;/div&gt;
+              &lt;/details&gt;
+            &lt;/div&gt;
+          &lt;/section&gt;
         &lt;/div&gt;
 
         &lt;div class=&quot;publish-panel&quot; data-publish-panel=&quot;manual&quot; hidden&gt;
@@ -3046,10 +3094,11 @@ html&gt;body{padding:0}&lt;/style&gt;
         &lt;/div&gt;
 
         &lt;div class=&quot;drawer-section&quot;&gt;
-          &lt;div class=&quot;drawer-section-title&quot;&gt;选择发布媒体 &lt;span&gt;勾选后可多选 · &lt;span data-platform-visible-count&gt;13&lt;/span&gt; 个搜索结果&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;drawer-section-title&quot;&gt;选择发布媒体 &lt;span&gt;可多选&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;chosen-media&quot; data-chosen-media hidden&gt;&lt;/div&gt;
           &lt;div class=&quot;platform-picker&quot; aria-label=&quot;发布媒体搜索结果&quot;&gt;
             &lt;div class=&quot;platform-picker-toolbar&quot;&gt;
-              &lt;label class=&quot;platform-search&quot; aria-label=&quot;搜索发文平台&quot;&gt;&lt;span&gt;⌕&lt;/span&gt;&lt;input type=&quot;search&quot; placeholder=&quot;搜索平台名称&quot; data-platform-search /&gt;&lt;/label&gt;
+              &lt;label class=&quot;platform-search&quot; aria-label=&quot;搜索发文平台&quot;&gt;&lt;svg width=&quot;16&quot; height=&quot;16&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;2&quot; stroke-linecap=&quot;round&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;10.5&quot; cy=&quot;10.5&quot; r=&quot;7.2&quot;/&gt;&lt;path d=&quot;m16 16 5 5&quot;/&gt;&lt;/svg&gt;&lt;input type=&quot;search&quot; placeholder=&quot;搜索平台名称&quot; aria-label=&quot;搜索发文平台&quot; data-platform-search /&gt;&lt;/label&gt;
             &lt;/div&gt;
             &lt;div class=&quot;platform-filter-options&quot; aria-label=&quot;发布媒体类型筛选&quot;&gt;
               &lt;button type=&quot;button&quot; class=&quot;geo-filter-option is-active&quot; data-platform-filter data-platform-filter-value=&quot;all&quot;&gt;不限&lt;/button&gt;
@@ -3081,13 +3130,13 @@ html&gt;body{padding:0}&lt;/style&gt;
                   &lt;/thead&gt;
                   &lt;tbody&gt;
                     &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
-                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择新浪网&quot; data-platform=&quot;新浪网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择新浪网&quot; data-platform=&quot;新浪网&quot; data-price=&quot;1.8&quot; /&gt;&lt;/td&gt;
                       &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;新浪网&lt;/td&gt;
                       &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
                       &lt;td class=&quot;platform-result-price&quot;&gt;¥ 1.80&lt;/td&gt;&lt;td&gt;全国新闻资讯媒体，覆盖面广&lt;/td&gt;&lt;td&gt;1小时内&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.8&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
-                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择网易&quot; data-platform=&quot;网易&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择网易&quot; data-platform=&quot;网易&quot; data-price=&quot;1.8&quot; /&gt;&lt;/td&gt;
                       &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;网易&lt;/td&gt;
                       &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;网易&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
                       &lt;td class=&quot;platform-result-price&quot;&gt;¥ 1.80&lt;/td&gt;&lt;td&gt;综合新闻与生活资讯频道&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.7&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
@@ -3111,7 +3160,7 @@ html&gt;body{padding:0}&lt;/style&gt;
                       &lt;td class=&quot;platform-result-price&quot;&gt;¥ 2.50&lt;/td&gt;&lt;td&gt;综合资讯与消费场景媒体&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.5&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
                     &lt;/tr&gt;
                     &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
-                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择中国网&quot; data-platform=&quot;中国网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择中国网&quot; data-platform=&quot;中国网&quot; data-price=&quot;1.8&quot; /&gt;&lt;/td&gt;
                       &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;中国网&lt;/td&gt;
                       &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
                       &lt;td class=&quot;platform-result-price&quot;&gt;¥ 1.80&lt;/td&gt;&lt;td&gt;全国性综合门户，覆盖多行业&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.6&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
@@ -3167,16 +3216,32 @@ html&gt;body{padding:0}&lt;/style&gt;
         &lt;/div&gt;
 
         &lt;div class=&quot;drawer-section&quot;&gt;
-          &lt;div class=&quot;drawer-section-title&quot;&gt;成本归因字段 &lt;span&gt;提交时必填&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;drawer-section-title&quot;&gt;发文信息 &lt;span&gt;提交时必填&lt;/span&gt;&lt;/div&gt;
           &lt;div class=&quot;drawer-field&quot;&gt;&lt;label&gt;文章来源 &lt;span class=&quot;field-tag&quot;&gt;必选&lt;/span&gt;&lt;/label&gt;&lt;div class=&quot;source-options&quot; role=&quot;radiogroup&quot; aria-label=&quot;文章来源&quot;&gt;&lt;label class=&quot;source-option&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;article-source&quot; value=&quot;自有agent&quot; checked /&gt;自有agent&lt;/label&gt;&lt;label class=&quot;source-option&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;article-source&quot; value=&quot;外部agent&quot; /&gt;外部agent&lt;/label&gt;&lt;/div&gt;&lt;/div&gt;
-          &lt;div class=&quot;drawer-field&quot;&gt;&lt;label for=&quot;brand-product&quot;&gt;品牌 / 产品 &lt;span class=&quot;field-tag&quot;&gt;预留字段 · 运营填写&lt;/span&gt;&lt;/label&gt;&lt;input id=&quot;brand-product&quot; class=&quot;drawer-input&quot; placeholder=&quot;预留字段运营填品牌产品&quot; /&gt;&lt;/div&gt;
-          &lt;div class=&quot;drawer-field&quot;&gt;&lt;label for=&quot;operator-name&quot;&gt;运营人员 &lt;span class=&quot;field-tag&quot;&gt;预留字段 · 运营填写&lt;/span&gt;&lt;/label&gt;&lt;input id=&quot;operator-name&quot; class=&quot;drawer-input&quot; placeholder=&quot;预留字段运营手动填运营名字&quot; /&gt;&lt;/div&gt;
+          &lt;div class=&quot;drawer-field&quot;&gt;&lt;label for=&quot;brand-product&quot;&gt;品牌 / 产品 &lt;span class=&quot;field-tag&quot;&gt;运营填写&lt;/span&gt;&lt;/label&gt;&lt;input id=&quot;brand-product&quot; class=&quot;drawer-input&quot; placeholder=&quot;请填写品牌或产品&quot; /&gt;&lt;/div&gt;
+          &lt;div class=&quot;drawer-field&quot;&gt;&lt;label for=&quot;operator-name&quot;&gt;运营人员 &lt;span class=&quot;field-tag&quot;&gt;运营填写&lt;/span&gt;&lt;/label&gt;&lt;input id=&quot;operator-name&quot; class=&quot;drawer-input&quot; placeholder=&quot;请填写运营人员姓名&quot; /&gt;&lt;/div&gt;
         &lt;/div&gt;
 
-        &lt;div class=&quot;drawer-cost&quot;&gt;&lt;div class=&quot;drawer-cost-label&quot;&gt;已选 &lt;strong data-selected-count&gt;2&lt;/strong&gt; 个平台&lt;br /&gt;&lt;span class=&quot;geo-muted&quot;&gt;提交后可在发文记录中查看状态、成本与链接&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;drawer-cost-value&quot;&gt;¥ &lt;span data-cost&gt;3.60&lt;/span&gt;&lt;small&gt;预估成本&lt;/small&gt;&lt;/div&gt;&lt;/div&gt;
       &lt;/div&gt;
-      &lt;div class=&quot;drawer-foot&quot;&gt;&lt;div class=&quot;drawer-foot-note&quot;&gt;发布任务将通过软文街 API 提交&lt;br /&gt;成功后自动回写文章链接&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-button primary drawer-submit&quot; data-submit&gt;确认一键发文&lt;/button&gt;&lt;/div&gt;
+      &lt;div class=&quot;drawer-foot&quot;&gt;
+        &lt;div class=&quot;drawer-foot-note&quot; aria-live=&quot;polite&quot;&gt;
+          &lt;div class=&quot;cost-line&quot;&gt;已选 &lt;strong data-selected-count&gt;0&lt;/strong&gt; 个平台 &lt;span&gt;预估成本 &lt;b&gt;¥ &lt;span data-cost&gt;0.00&lt;/span&gt;&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;
+          &lt;div data-next-step&gt;&lt;/div&gt;
+        &lt;/div&gt;
+        &lt;button type=&quot;button&quot; class=&quot;geo-button primary drawer-submit&quot; data-submit disabled&gt;确认一键发文&lt;/button&gt;
+      &lt;/div&gt;
     &lt;/aside&gt;
+    &lt;dialog class=&quot;draft-dialog&quot; data-detail-modal aria-labelledby=&quot;detail-heading&quot;&gt;
+      &lt;div class=&quot;drawer-head&quot;&gt;
+        &lt;div class=&quot;drawer-title&quot; id=&quot;detail-heading&quot;&gt;发文详情&lt;/div&gt;
+        &lt;button class=&quot;geo-icon-button&quot; aria-label=&quot;关闭详情&quot; type=&quot;button&quot; data-close-detail&gt;×&lt;/button&gt;
+      &lt;/div&gt;
+      &lt;div class=&quot;draft-detail&quot;&gt;
+        &lt;div class=&quot;draft-summary&quot;&gt;&lt;strong data-detail-title&gt;&lt;/strong&gt;&lt;span data-detail-status&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;div class=&quot;article-source-meta&quot; data-detail-meta&gt;&lt;/div&gt;
+        &lt;div class=&quot;draft-body&quot; data-detail-body&gt;&lt;/div&gt;
+      &lt;/div&gt;
+    &lt;/dialog&gt;
     &lt;div class=&quot;geo-batch-modal&quot; data-batch-modal hidden aria-label=&quot;批量搜索媒体平台&quot;&gt;
       &lt;div class=&quot;geo-batch-card&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;batch-search-title&quot;&gt;
         &lt;div class=&quot;geo-batch-head&quot;&gt;&lt;div class=&quot;geo-batch-title&quot; id=&quot;batch-search-title&quot;&gt;批量搜索&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;geo-icon-button&quot; data-close-batch aria-label=&quot;关闭批量搜索&quot;&gt;×&lt;/button&gt;&lt;/div&gt;
@@ -3211,40 +3276,284 @@ html&gt;body{padding:0}&lt;/style&gt;
         all(&quot;[data-page-panel]&quot;).forEach((panel) =&gt; { panel.hidden = panel.dataset.pagePanel !== tab; });
       };
 
-      const setMode = (mode) =&gt; {
-        all(&quot;[data-mode]&quot;).forEach((button) =&gt; {
+      // Only generated drafts belong in the picker. A submitted job holds one
+      // draft ID and one media destination, independent of title and brand edits.
+      const drafts = [
+        { id: &quot;screen&quot;, title: &quot;客厅电视怎么选？从观看距离到屏幕尺寸&quot;, brand: &quot;创维&quot;, product: &quot;电视&quot;, time: &quot;2026-12-24 14:32&quot;,
+          body: &quot;在客厅选电视，先量坐在沙发上时眼睛到屏幕的距离，再量电视墙的可用宽度。把候选机型的外框尺寸贴在墙上，能直观看到画面占用的空间。\n\n如果家人常坐在沙发两侧，试机时也要从侧面看看画面。白天看球赛可以检查屏幕反光，夜里看电影则可以留意暗部细节。最后给音箱、插座和走线留出位置。&quot; },
+        { id: &quot;mask&quot;, title: one(&quot;.article-title&quot;).textContent, brand: &quot;通用 GEO&quot;, product: &quot;护肤品&quot;, time: &quot;2026-12-24 10:18&quot;,
+          body: all(&quot;.article-body p&quot;).map(p =&gt; p.textContent).join(&quot;\n\n&quot;) },
+        { id: &quot;audio&quot;, title: &quot;通勤降噪耳机怎么选？地铁和办公室的试听清单&quot;, brand: &quot;森海塞尔&quot;, product: &quot;降噪耳机&quot;, time: &quot;2026-12-23 17:26&quot;,
+          body: &quot;地铁里的低频轰鸣和办公室里近处的说话声，对耳机是两种不同的考验。试听时先把音乐关掉，对比降噪开关前后的环境声，再用熟悉的曲目比较不同音量下的人声清晰度。\n\n连续戴一段时间，观察眼镜腿附近有没有压迫感。经常在路上接电话的人，可以录一段语音，听听麦克风收进去多少风声。&quot; },
+        { id: &quot;serum&quot;, title: &quot;高端抗老成分盘点：视黄醇、胜肽与玻色因&quot;, brand: &quot;SK-II&quot;, product: &quot;抗老精华&quot;, time: &quot;2026-12-21 18:02&quot;,
+          body: &quot;看一瓶精华的成分表，可以先记下自己关心的成分，再查清产品的使用说明。视黄醇、胜肽和玻色因会出现在不同的配方中，单看一个名称很难判断使用感受。\n\n对比时把质地、包装、规格和开封后的使用期限列在一起，再算每毫升价格，更容易判断它是否适合自己的日常习惯。&quot; },
+        { id: &quot;display&quot;, title: &quot;看球赛和看电影，电视画面该怎么调？&quot;, brand: &quot;创维&quot;, product: &quot;电视&quot;, time: &quot;2026-12-16 11:20&quot;,
+          body: &quot;先挑一段熟悉的片源，保持客厅光线不变，再逐项比较画面模式。看球赛时观察快速移动的球和字幕，看电影时可以选择有阴影和灯光的片段。\n\n每次只调整一个选项，记下变化。家人观看偏好不同，可以分别保存常用模式。&quot; },
+        { id: &quot;travel&quot;, title: &quot;短途出差，头戴式耳机和入耳式耳机怎么选？&quot;, brand: &quot;森海塞尔&quot;, product: &quot;耳机&quot;, time: &quot;2026-12-10 09:45&quot;,
+          body: &quot;把一趟出差拆成通勤、候车、乘车和会议几个场景。头戴式耳机放进包里占多少空间，入耳式耳机能否随时装回充电盒，都值得在出门前试一遍。\n\n若要在电脑和手机之间频繁切换，记得实际试一下切换设备和接听电话的操作。&quot; },
+        { id: &quot;winter&quot;, title: &quot;冬季护肤清单：面霜和精华的搭配思路&quot;, brand: &quot;SK-II&quot;, product: &quot;护肤品&quot;, time: &quot;2026-12-04 15:08&quot;,
+          body: &quot;整理冬季护肤品时，先看手头已有的面霜和精华。记录早晚使用的顺序、肤感和是否搓泥，选择质地时也要考虑上妆习惯。\n\n如果常在暖气房和户外之间往返，可以分别记下两个场景中的使用体验，作为下次选购依据。&quot; },
+        { id: &quot;car&quot;, title: &quot;20 万级方程 S 纯电轿跑选购指南&quot;, brand: &quot;方程豹&quot;, product: &quot;方程 S&quot;, time: &quot;2026-11-24 17:39&quot;,
+          body: &quot;选购纯电轿跑前，先列出平日通勤里程、常坐人数和充电条件。预约试驾时，可以把家中常用的儿童座椅或行李箱带上，验证后排与后备厢是否够用。\n\n比较不同配置时，把落地预算、选装费用和日常补能成本分开记录，方便安排试驾和购车计划。&quot; },
+        { id: &quot;parking&quot;, title: &quot;纯电车日常通勤，怎么规划每周充电安排？&quot;, brand: &quot;方程豹&quot;, product: &quot;纯电汽车&quot;, time: &quot;2026-11-19 16:12&quot;,
+          body: &quot;先记录一周的实际行驶距离和停车时间，找出可以稳定充电的时段。把公司、家附近和常去商圈的充电站放到同一份清单里。\n\n对比充电站时，除了电费，还要考虑服务费、停车费、绕行距离和高峰排队时间。&quot; }
+      ];
+      const draftById = id =&gt; drafts.find(item =&gt; item.id === id);
+      const labels = { unsent: &quot;未发文&quot;, success: &quot;已发文&quot;, processing: &quot;发布中&quot;, failed: &quot;发布失败&quot; };
+      const recordLabels = { all: &quot;全部&quot;, processing: &quot;发布中&quot;, success: &quot;发布成功&quot;, failed: &quot;发布失败&quot; };
+      const platforms = all(&quot;input[data-platform]&quot;);
+      const price = name =&gt; Number(platforms.find(input =&gt; input.dataset.platform === name).dataset.price);
+      const job = (id, draftId, media, status, time, brand, operator) =&gt; ({
+        id, draft: draftById(draftId), media, status, time, brand, operator, source: &quot;自有agent&quot;
+      });
+      const records = [
+        job(10284, &quot;mask&quot;, &quot;新浪网&quot;, &quot;success&quot;, &quot;2026-12-24 10:18&quot;, &quot;通用 GEO / 护肤品&quot;, &quot;李四&quot;),
+        { id: 10279, draft: { title: &quot;开放式与封闭式头戴耳机怎么选？&quot;, body: &quot;选耳机时，可以先考虑使用环境。安静书房和共享办公室对声音外泄的要求不同，建议在常用音量下比较两种耳机的佩戴体验。&quot; }, media: &quot;中国网&quot;, status: &quot;processing&quot;, time: &quot;2026-12-24 09:52&quot;, brand: &quot;森海塞尔 / 头戴耳机&quot;, source: &quot;外部agent&quot;, operator: &quot;王五&quot; },
+        job(10261, &quot;audio&quot;, &quot;网易&quot;, &quot;processing&quot;, &quot;2026-12-23 18:40&quot;, &quot;森海塞尔 / 降噪耳机&quot;, &quot;王五&quot;),
+        job(10251, &quot;serum&quot;, &quot;东方网&quot;, &quot;success&quot;, &quot;2026-12-23 18:06&quot;, &quot;SK-II / 抗老精华&quot;, &quot;李四&quot;),
+        job(10237, &quot;car&quot;, &quot;行业门户&quot;, &quot;failed&quot;, &quot;2026-12-23 16:40&quot;, &quot;方程豹 / 方程 S&quot;, &quot;赵六&quot;)
+      ];
+      let nextJobId = records[0].id + 1;
+      const draftJobs = draft =&gt; records.filter(record =&gt; record.draft.id === draft.id);
+      const summarize = jobs =&gt; {
+        if (jobs.some(item =&gt; item.status === &quot;success&quot;)) return &quot;success&quot;;
+        if (jobs.some(item =&gt; item.status === &quot;processing&quot;)) return &quot;processing&quot;;
+        return jobs.length ? &quot;failed&quot; : &quot;unsent&quot;;
+      };
+      const statusOf = draft =&gt; summarize(draftJobs(draft));
+      const el = (tag, className = &quot;&quot;, text = &quot;&quot;) =&gt; {
+        const node = document.createElement(tag);
+        node.className = className;
+        node.textContent = text;
+        return node;
+      };
+      const action = (label, handler, className = &quot;geo-row-action&quot;) =&gt; {
+        const button = el(&quot;button&quot;, className, label);
+        button.type = &quot;button&quot;;
+        if (handler) button.addEventListener(&quot;click&quot;, handler);
+        return button;
+      };
+      const badge = (status, names = labels) =&gt; el(&quot;span&quot;, &quot;geo-badge &quot; + status, names[status]);
+      const money = media =&gt; &quot;¥ &quot; + price(media).toFixed(2);
+      const draftMeta = draft =&gt; draft.brand + &quot; · &quot; + draft.product + &quot;　&quot; + draft.time;
+
+      // Both history surfaces read the same per-destination receipts.
+      const detail = one(&quot;[data-detail-modal]&quot;);
+      let viewing = null;
+      const showDetail = record =&gt; {
+        viewing = record;
+        one(&quot;[data-detail-title]&quot;).textContent = record.draft.title;
+        one(&quot;[data-detail-status]&quot;).replaceChildren(badge(record.status, recordLabels));
+        one(&quot;[data-detail-meta]&quot;).textContent = [record.time, record.media, money(record.media), record.brand, record.source, record.operator].join(&quot; · &quot;);
+        one(&quot;[data-detail-body]&quot;).textContent = record.draft.body;
+        if (!detail.open) detail.showModal();
+      };
+      one(&quot;[data-close-detail]&quot;).addEventListener(&quot;click&quot;, () =&gt; detail.close());
+      detail.addEventListener(&quot;close&quot;, () =&gt; { viewing = null; });
+
+      const recordRow = record =&gt; {
+        const row = el(&quot;tr&quot;, &quot;record-row&quot;);
+        row.dataset.status = record.status;
+        const cell = (text, cls) =&gt; {
+          const td = el(&quot;td&quot;, cls, text);
+          row.append(td);
+          return td;
+        };
+        const method = record.draft.id ? &quot;生文后一键发文&quot; : &quot;自主发文&quot;;
+        cell(&quot;&quot;, &quot;geo-article-cell&quot;).append(el(&quot;div&quot;, &quot;geo-article-title&quot;, record.draft.title), el(&quot;div&quot;, &quot;geo-article-meta&quot;, method + &quot; · &quot; + record.time));
+        cell(&quot;软文街 · &quot; + record.media, &quot;geo-platform-cell&quot;).append(el(&quot;span&quot;, &quot;geo-platform-source&quot;, &quot;模拟任务 SWJ-&quot; + record.id));
+        cell(record.brand);
+        cell(&quot;&quot;).append(el(&quot;span&quot;, &quot;geo-source-badge&quot; + (record.source === &quot;外部agent&quot; ? &quot; external&quot; : &quot;&quot;), record.source));
+        cell(record.operator);
+        cell(&quot;&quot;).append(badge(record.status, recordLabels));
+        cell(money(record.media), &quot;geo-cost&quot;);
+        const preview = () =&gt; showDetail(record);
+        if (record.status === &quot;success&quot;) cell(&quot;&quot;).append(action(&quot;查看文章&quot;, preview));
+        else cell(record.status === &quot;processing&quot; ? &quot;等待返回&quot; : &quot;—&quot;, &quot;geo-muted&quot;);
+        const actions = el(&quot;div&quot;, &quot;geo-row-actions&quot;);
+        if (record.status === &quot;failed&quot;) {
+          const retry = action(&quot;重试&quot;, null, &quot;geo-row-action danger&quot;);
+          retry.dataset.openDrawer = &quot;oneclick&quot;;
+          retry.dataset.draftId = record.draft.id;
+          retry.dataset.platformName = record.media;
+          actions.append(retry);
+        } else if (record.status === &quot;processing&quot;) {
+          actions.append(action(&quot;刷新&quot;, () =&gt; complete([record])));
+        } else {
+          actions.append(action(&quot;详情&quot;, preview));
+        }
+        cell(&quot;&quot;).append(actions);
+        return row;
+      };
+      const renderRecords = () =&gt; {
+        one(&quot;[data-records]&quot;).replaceChildren(...records.map(recordRow));
+        for (const button of all(&quot;[data-status-filter]&quot;)) {
+          const key = button.dataset.statusFilter;
+          const count = records.filter(item =&gt; key === &quot;all&quot; || item.status === key).length;
+          button.textContent = recordLabels[key] + &quot; &quot; + count;
+        }
+        applyRecordFilters();
+      };
+
+      const drawer = one(&quot;[data-drawer]&quot;);
+      const drawerBody = one(&quot;.drawer-body&quot;);
+      const submit = one(&quot;[data-submit]&quot;);
+      const draftSearch = one(&quot;[data-draft-search]&quot;);
+      const draftFilter = one(&quot;[data-draft-filter]&quot;);
+      const draftList = one(&quot;[data-draft-list]&quot;);
+      const brandInput = one(&quot;#brand-product&quot;);
+      const operatorInput = one(&quot;#operator-name&quot;);
+      const nextStep = one(&quot;[data-next-step]&quot;);
+      let selected = null;
+      let opener = null;
+      let mode = &quot;oneclick&quot;;
+      let fromPreview = false;
+      let manualBrand = &quot;&quot;;
+      let articleBrand = &quot;&quot;;
+      const draftInfo = draft =&gt; {
+        const info = el(&quot;span&quot;);
+        info.append(el(&quot;span&quot;, &quot;history-title&quot;, draft.title), el(&quot;span&quot;, &quot;history-meta&quot;, draftMeta(draft)));
+        return info;
+      };
+      const renderPicker = () =&gt; {
+        const term = draftSearch.value.toLowerCase().trim();
+        const matches = drafts.filter(draft =&gt; {
+          const found = [draft.title, draft.brand, draft.product].some(value =&gt; value.toLowerCase().includes(term));
+          return found &amp;&amp; (draftFilter.value === &quot;all&quot; || statusOf(draft) === draftFilter.value);
+        });
+        one(&quot;[data-draft-count]&quot;).textContent = &quot;共 &quot; + matches.length + &quot; 篇 · 最新生成在前&quot;;
+        one(&quot;[data-draft-empty]&quot;).hidden = !!matches.length;
+        draftList.hidden = !matches.length;
+        draftList.replaceChildren(...matches.map(draft =&gt; {
+          const row = el(&quot;label&quot;, &quot;draft-option&quot;);
+          const radio = el(&quot;input&quot;);
+          radio.type = &quot;radio&quot;;
+          radio.name = &quot;history-article&quot;;
+          radio.value = draft.id;
+          radio.addEventListener(&quot;change&quot;, () =&gt; {
+            selectDraft(draft);
+            one(&quot;[data-change-draft]&quot;).focus({ preventScroll: true });
+          });
+          row.append(radio, draftInfo(draft), badge(statusOf(draft)));
+          return row;
+        }));
+      };
+      const renderSelected = () =&gt; {
+        one(&quot;[data-draft-picker]&quot;).hidden = !!selected;
+        one(&quot;[data-draft-selected]&quot;).hidden = !selected;
+        if (!selected) return;
+        one(&quot;[data-selected-heading]&quot;).textContent = fromPreview ? &quot;当前文章&quot; : &quot;已选文章&quot;;
+        one(&quot;[data-draft-title]&quot;).textContent = selected.title;
+        one(&quot;[data-draft-meta]&quot;).textContent = draftMeta(selected);
+        one(&quot;[data-draft-body]&quot;).textContent = selected.body;
+        one(&quot;[data-draft-badge]&quot;).replaceChildren(badge(statusOf(selected)));
+        const jobs = draftJobs(selected);
+        const media = [...new Set(jobs.map(job =&gt; job.media))];
+        const details = [&quot;success&quot;, &quot;processing&quot;, &quot;failed&quot;].map(status =&gt; {
+          const group = media.filter(name =&gt; summarize(jobs.filter(job =&gt; job.media === name)) === status);
+          return group.length ? labels[status] + &quot; · &quot; + group.join(&quot;、&quot;) : &quot;&quot;;
+        }).filter(Boolean);
+        const past = one(&quot;[data-past-media]&quot;);
+        past.hidden = details.length === 0;
+        past.textContent = details.join(&quot;　&quot;);
+      };
+      const renderHistory = () =&gt; {
+        one(&quot;[data-creation-count]&quot;).textContent = &quot;共 &quot; + drafts.length + &quot; 篇&quot;;
+        one(&quot;[data-creation-history]&quot;).replaceChildren(...drafts.map(draft =&gt; {
+          const row = el(&quot;div&quot;, &quot;history-row&quot;);
+          const button = action(&quot;发文&quot;);
+          button.dataset.openDrawer = &quot;oneclick&quot;;
+          button.dataset.draftId = draft.id;
+          row.append(draftInfo(draft), badge(statusOf(draft)), button);
+          return row;
+        }));
+        renderPicker();
+        renderSelected();
+      };
+
+      const chosenPlatforms = () =&gt; platforms.filter(input =&gt; input.checked);
+      const recalcCost = () =&gt; {
+        const inputs = chosenPlatforms();
+        const total = inputs.reduce((sum, input) =&gt; sum + Number(input.dataset.price), 0);
+        one(&quot;[data-selected-count]&quot;).textContent = inputs.length;
+        one(&quot;[data-cost]&quot;).textContent = total.toFixed(2);
+        const chips = one(&quot;[data-chosen-media]&quot;);
+        chips.hidden = inputs.length === 0;
+        chips.replaceChildren(...inputs.map(input =&gt; {
+          const name = input.dataset.platform;
+          const chip = action(name + &quot;  ×&quot;, () =&gt; input.click(), &quot;&quot;);
+          chip.setAttribute(&quot;aria-label&quot;, &quot;移除&quot; + name);
+          return chip;
+        }));
+        const needDraft = mode === &quot;oneclick&quot; &amp;&amp; !selected;
+        const duplicates = !needDraft &amp;&amp; mode === &quot;oneclick&quot; &amp;&amp; draftJobs(selected).some(record =&gt;
+          record.status !== &quot;failed&quot; &amp;&amp; inputs.some(input =&gt; input.dataset.platform === record.media)
+        );
+        submit.disabled = needDraft || inputs.length === 0;
+        nextStep.classList.toggle(&quot;warning&quot;, duplicates);
+        nextStep.textContent = needDraft ? &quot;请选择一篇历史成稿&quot; :
+          !inputs.length ? &quot;请勾选发布媒体&quot; :
+          duplicates ? &quot;已选媒体中有发过或正在发布的平台，请核对&quot; :
+          !operatorInput.value.trim() || !brandInput.value.trim() ? &quot;请补全品牌和运营人员&quot; : &quot;提交后可在发文记录中查看结果&quot;;
+      };
+      const selectDraft = (draft, preview = false) =&gt; {
+        selected = draft;
+        fromPreview = preview;
+        articleBrand = draft ? draft.brand + &quot; / &quot; + draft.product : &quot;&quot;;
+        brandInput.value = articleBrand;
+        brandInput.removeAttribute(&quot;aria-invalid&quot;);
+        one(&quot;[data-draft-preview]&quot;).open = false;
+        renderSelected();
+        recalcCost();
+        drawerBody.scrollTop = 0;
+      };
+      const resetPicker = () =&gt; {
+        draftSearch.value = &quot;&quot;;
+        draftFilter.value = &quot;all&quot;;
+        renderPicker();
+        draftList.scrollTop = 0;
+      };
+      const setMode = nextMode =&gt; {
+        mode = nextMode;
+        const manual = mode === &quot;manual&quot;;
+        for (const button of all(&quot;[data-mode]&quot;)) {
           const active = button.dataset.mode === mode;
           button.classList.toggle(&quot;is-active&quot;, active);
           button.setAttribute(&quot;aria-selected&quot;, String(active));
-        });
-        all(&quot;[data-publish-panel]&quot;).forEach((panel) =&gt; { panel.hidden = panel.dataset.publishPanel !== mode; });
-        const title = one(&quot;[data-drawer-title]&quot;);
-        const submit = one(&quot;[data-submit]&quot;);
-        if (title) title.textContent = mode === &quot;manual&quot; ? &quot;自主发文&quot; : &quot;一键发文&quot;;
-        if (submit) submit.textContent = mode === &quot;manual&quot; ? &quot;确认发文&quot; : &quot;确认一键发文&quot;;
+        }
+        for (const panel of all(&quot;[data-publish-panel]&quot;)) panel.hidden = panel.dataset.publishPanel !== mode;
+        one(&quot;[data-drawer-title]&quot;).textContent = manual ? &quot;自主发文&quot; : &quot;一键发文&quot;;
+        submit.textContent = manual ? &quot;确认发文&quot; : &quot;确认一键发文&quot;;
+        brandInput.value = manual ? manualBrand : articleBrand;
+        brandInput.removeAttribute(&quot;aria-invalid&quot;);
+        recalcCost();
       };
-
-      const openDrawer = (mode) =&gt; {
-        one(&quot;[data-drawer]&quot;).hidden = false;
-        one(&quot;[data-close-drawer]&quot;).hidden = false;
-        one(&quot;.geo-backdrop&quot;).hidden = false;
-        setMode(mode || &quot;oneclick&quot;);
-        document.body.style.overflow = &quot;hidden&quot;;
+      const setDialogVisible = visible =&gt; {
+        drawer.hidden = !visible;
+        one(&quot;.geo-backdrop&quot;).hidden = !visible;
+        all(&quot;.geo-topbar, [data-app-panel]&quot;).forEach(panel =&gt; { panel.inert = visible; });
+        document.documentElement.style.overflow = visible ? &quot;hidden&quot; : &quot;&quot;;
       };
-
+      const openDrawer = button =&gt; {
+        opener = button;
+        const media = button.dataset.platformName || button.closest(&quot;[data-media-row]&quot;)?.querySelector(&quot;.geo-media-name&quot;).textContent;
+        for (const input of platforms) input.checked = input.dataset.platform === media;
+        for (const filter of all(&quot;[data-platform-filter]&quot;)) filter.classList.toggle(&quot;is-active&quot;, filter.dataset.platformFilterValue === &quot;all&quot;);
+        for (const input of all(&quot;[aria-invalid]&quot;)) input.removeAttribute(&quot;aria-invalid&quot;);
+        platformSearch.value = &quot;&quot;;
+        one(&quot;[data-toast]&quot;).hidden = true;
+        one(&#x27;input[name=&quot;article-source&quot;][value=&quot;自有agent&quot;]&#x27;).checked = true;
+        setDialogVisible(true);
+        resetPicker();
+        selectDraft(draftById(button.dataset.draftId) || null, button.hasAttribute(&quot;data-from-preview&quot;));
+        setMode(button.dataset.openDrawer);
+        applyPlatformFilters();
+        one(&quot;.platform-result-scroll&quot;).scrollTo(0, 0);
+        drawer.focus({ preventScroll: true });
+      };
       const closeDrawer = () =&gt; {
-        one(&quot;[data-drawer]&quot;).hidden = true;
-        one(&quot;.geo-backdrop&quot;).hidden = true;
-        document.body.style.overflow = &quot;&quot;;
-      };
-
-      const recalcCost = () =&gt; {
-        const inputs = all(&#x27;input[data-platform]:checked&#x27;);
-        const total = inputs.reduce((sum, input) =&gt; sum + Number(input.dataset.price || 0), 0);
-        const count = one(&quot;[data-selected-count]&quot;);
-        const cost = one(&quot;[data-cost]&quot;);
-        if (count) count.textContent = String(inputs.length);
-        if (cost) cost.textContent = total.toFixed(2);
+        setDialogVisible(false);
+        opener?.focus({ preventScroll: true });
       };
 
       let recordStatus = &quot;all&quot;;
@@ -3253,7 +3562,7 @@ html&gt;body{padding:0}&lt;/style&gt;
         const query = search ? search.value.trim().toLowerCase() : &quot;&quot;;
         all(&quot;.record-row&quot;).forEach((row) =&gt; {
           const matchesStatus = recordStatus === &quot;all&quot; || row.dataset.status === recordStatus;
-          const matchesQuery = !query || row.innerText.toLowerCase().includes(query);
+          const matchesQuery = !query || row.querySelector(&quot;.geo-article-title&quot;).textContent.toLowerCase().includes(query);
           row.hidden = !(matchesStatus &amp;&amp; matchesQuery);
         });
       };
@@ -3294,8 +3603,6 @@ html&gt;body{padding:0}&lt;/style&gt;
           option.hidden = !visible;
           if (visible) visibleCount += 1;
         });
-        const count = one(&quot;[data-platform-visible-count]&quot;);
-        if (count) count.textContent = String(visibleCount);
         const resultCount = one(&quot;[data-platform-result-count]&quot;);
         if (resultCount) resultCount.textContent = String(visibleCount);
         const empty = one(&quot;[data-platform-result-empty]&quot;);
@@ -3308,6 +3615,7 @@ html&gt;body{padding:0}&lt;/style&gt;
         if (!selectAll) return;
         const visibleInputs = all(&quot;.platform-result-row:not([hidden]) input[data-platform]&quot;);
         const checkedCount = visibleInputs.filter((input) =&gt; input.checked).length;
+        selectAll.disabled = visibleInputs.length === 0;
         selectAll.checked = visibleInputs.length &gt; 0 &amp;&amp; checkedCount === visibleInputs.length;
         selectAll.indeterminate = checkedCount &gt; 0 &amp;&amp; checkedCount &lt; visibleInputs.length;
       };
@@ -3317,9 +3625,44 @@ html&gt;body{padding:0}&lt;/style&gt;
 
       all(&quot;[data-app-view]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; setAppView(button.dataset.appView)));
       all(&quot;[data-page-tab]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; { setPageTab(button.dataset.pageTab); if (button.dataset.pageTab === &quot;media&quot;) applyMediaFilters(); }));
-      all(&quot;[data-open-drawer]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; openDrawer(button.dataset.openDrawer)));
+      // On narrow screens keep names and prices next to their checkboxes.
+      const compactTable = matchMedia(&quot;(max-width: 570px)&quot;);
+      const tableCells = all(&quot;.platform-result-table tr&quot;).map(row =&gt; Array.from(row.cells));
+      const orderColumns = () =&gt; {
+        for (const cells of tableCells) {
+          const anchor = compactTable.matches ? cells[1] : cells[6];
+          anchor.before(cells[4], cells[5]);
+        }
+      };
+      compactTable.addEventListener(&quot;change&quot;, orderColumns);
+      orderColumns();
+      root.addEventListener(&quot;click&quot;, event =&gt; {
+        const button = event.target.closest(&quot;[data-open-drawer]&quot;);
+        if (button) openDrawer(button);
+      });
+      drawer.addEventListener(&quot;keydown&quot;, event =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; !event.isComposing) closeDrawer();
+      });
+      draftSearch.addEventListener(&quot;input&quot;, renderPicker);
+      draftFilter.addEventListener(&quot;change&quot;, renderPicker);
+      one(&quot;[data-reset-drafts]&quot;).addEventListener(&quot;click&quot;, resetPicker);
+      one(&quot;[data-change-draft]&quot;).addEventListener(&quot;click&quot;, () =&gt; {
+        selectDraft(null);
+        resetPicker();
+        draftSearch.focus({ preventScroll: true });
+      });
+      brandInput.addEventListener(&quot;input&quot;, () =&gt; {
+        if (mode === &quot;manual&quot;) manualBrand = brandInput.value;
+        else articleBrand = brandInput.value;
+      });
+      for (const input of [brandInput, operatorInput, one(&quot;#manual-title&quot;), one(&quot;#manual-content&quot;)]) {
+        input.addEventListener(&quot;input&quot;, () =&gt; {
+          input.removeAttribute(&quot;aria-invalid&quot;);
+          recalcCost();
+        });
+      }
       all(&quot;[data-close-drawer]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, closeDrawer));
-      all(&quot;[data-mode]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; { setMode(button.dataset.mode); recalcCost(); }));
+      all(&quot;[data-mode]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; setMode(button.dataset.mode)));
       all(&#x27;input[data-platform]&#x27;).forEach((input) =&gt; input.addEventListener(&quot;change&quot;, () =&gt; { recalcCost(); updatePlatformSelectAll(); }));
       const selectAllPlatforms = one(&quot;[data-platform-select-all]&quot;);
       if (selectAllPlatforms) selectAllPlatforms.addEventListener(&quot;change&quot;, () =&gt; {
@@ -3371,22 +3714,69 @@ html&gt;body{padding:0}&lt;/style&gt;
       const platformSearch = one(&quot;[data-platform-search]&quot;);
       if (platformSearch) platformSearch.addEventListener(&quot;input&quot;, applyPlatformFilters);
 
-      const submit = one(&quot;[data-submit]&quot;);
-      if (submit) submit.addEventListener(&quot;click&quot;, () =&gt; {
+      let toastTimer;
+      const notify = message =&gt; {
         const toast = one(&quot;[data-toast]&quot;);
-        if (toast) { toast.hidden = false; setTimeout(() =&gt; { toast.hidden = true; }, 2500); }
-        const processing = one(&#x27;.record-row[data-status=&quot;processing&quot;] .geo-badge&#x27;);
-        if (processing) { processing.className = &quot;geo-badge processing&quot;; processing.textContent = &quot;发布中&quot;; }
+        toast.textContent = message;
+        toast.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() =&gt; { toast.hidden = true; }, 2600);
+      };
+      // Simulated receipts only. No article or operator input leaves this page.
+      const complete = batch =&gt; {
+        if (!batch.some(record =&gt; record.status === &quot;processing&quot;)) return;
+        batch.forEach(record =&gt; { record.status = &quot;success&quot;; });
+        renderRecords();
+        renderHistory();
+        if (!drawer.hidden) recalcCost();
+        if (viewing &amp;&amp; detail.open) showDetail(viewing);
+      };
+      submit.addEventListener(&quot;click&quot;, () =&gt; {
+        const manual = mode === &quot;manual&quot;;
+        const inputs = chosenPlatforms();
+        if (!inputs.length || (!manual &amp;&amp; !selected) || drawer.hidden) return;
+        const fields = manual ? [[one(&quot;#manual-title&quot;), &quot;文章标题&quot;], [one(&quot;#manual-content&quot;), &quot;文章正文&quot;]] : [];
+        fields.push([brandInput, &quot;品牌或产品&quot;], [operatorInput, &quot;运营人员姓名&quot;]);
+        for (const [field, name] of fields) {
+          if (field.value.trim()) continue;
+          field.setAttribute(&quot;aria-invalid&quot;, &quot;true&quot;);
+          field.focus();
+          nextStep.classList.add(&quot;warning&quot;);
+          nextStep.textContent = &quot;请填写&quot; + name;
+          return;
+        }
+        const draft = manual ? { title: one(&quot;#manual-title&quot;).value.trim(), body: one(&quot;#manual-content&quot;).value.trim(), summary: one(&quot;#manual-summary&quot;).value.trim() } : selected;
+        const now = new Date();
+        const time = new Date(now - now.getTimezoneOffset() * 60000).toISOString().slice(0, 16).replace(&quot;T&quot;, &quot; &quot;);
+        const batch = inputs.map(input =&gt; ({
+          id: nextJobId++, draft, time, media: input.dataset.platform, status: &quot;processing&quot;,
+          brand: brandInput.value.trim(), operator: operatorInput.value.trim(),
+          source: one(&#x27;input[name=&quot;article-source&quot;]:checked&#x27;).value
+        }));
+        records.unshift(...batch);
         closeDrawer();
+        if (manual) {
+          manualBrand = &quot;&quot;;
+          for (const field of all(&quot;[data-publish-panel=manual] input, [data-publish-panel=manual] textarea&quot;)) field.value = &quot;&quot;;
+        }
+        setAppView(&quot;publishing&quot;);
+        setPageTab(&quot;records&quot;);
+        reset.click();
+        renderRecords();
+        renderHistory();
+        window.scrollTo(0, 0);
+        one(&quot;.geo-table-wrap&quot;).scrollLeft = 0;
+        notify(&quot;已创建 &quot; + batch.length + &quot; 条模拟发文记录&quot;);
+        setTimeout(() =&gt; complete(batch), 4000);
       });
 
       setAppView(&quot;publishing&quot;);
       setPageTab(&quot;records&quot;);
-      setMode(&quot;oneclick&quot;);
-      recalcCost();
-      applyRecordFilters();
+      renderRecords();
+      renderHistory();
       applyMediaFilters();
       applyPlatformFilters();
+      if (root.hasAttribute(&quot;data-start-history&quot;)) openDrawer(one(&quot;.geo-actions [data-open-drawer=oneclick]&quot;));
     })();
   &lt;/script&gt;
 &lt;/div&gt;
@@ -4378,7 +4768,9 @@ html&gt;body{padding:0}&lt;/style&gt;
       // Ignore missing or invalid cache entries and measure the live frame.
     }
   }
-  frame.srcdoc = frameHtml;
+  frame.srcdoc = location.hash === "#history"
+    ? frameHtml.replace('<div id="geo-publish-design">', '<div id="geo-publish-design" data-start-history>')
+    : frameHtml;
   delete frame.dataset.srcdoc;
 })();
 </script>
