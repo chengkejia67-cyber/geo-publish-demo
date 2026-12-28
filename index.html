@@ -2551,8 +2551,38 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .platform-search input { width: 100%; height: 30px; border: 0; outline: 0; color: var(--geo-text); background: transparent; font-size: 11px; }
     #geo-publish-design .platform-filter-options { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 9px; }
     #geo-publish-design .platform-filter-options .geo-filter-option { padding: 4px 8px; font-size: 10px; }
-    #geo-publish-design .platform-select-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-height: 282px; overflow: auto; padding-right: 2px; }
-    #geo-publish-design .platform-option[hidden] { display: none; }
+    #geo-publish-design .platform-result-shell { border: 1px solid var(--geo-border); border-radius: 9px; background: var(--geo-surface); overflow: hidden; }
+    #geo-publish-design .platform-result-caption { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 10px; border-bottom: 1px solid var(--geo-border); color: var(--geo-text-faint); background: var(--geo-surface-soft); font-size: 10px; }
+    #geo-publish-design .platform-result-caption strong { color: var(--geo-text); font-weight: 650; }
+    #geo-publish-design .platform-result-scroll { max-height: 300px; overflow: auto; }
+    #geo-publish-design .platform-result-table { width: 100%; min-width: 1100px; border-collapse: collapse; table-layout: fixed; }
+    #geo-publish-design .platform-result-table th,
+    #geo-publish-design .platform-result-table td { padding: 9px 10px; border-bottom: 1px solid var(--geo-border); text-align: left; vertical-align: middle; font-size: 10px; }
+    #geo-publish-design .platform-result-table th { position: sticky; top: 0; z-index: 2; color: var(--geo-text-soft); background: var(--geo-surface-soft); font-weight: 650; white-space: nowrap; }
+    #geo-publish-design .platform-result-table td { color: var(--geo-text-soft); line-height: 1.4; }
+    #geo-publish-design .platform-result-table tbody tr:last-child td { border-bottom: 0; }
+    #geo-publish-design .platform-result-table tbody tr:hover { background: var(--geo-surface-soft); }
+    #geo-publish-design .platform-result-table tbody tr[hidden] { display: none; }
+    #geo-publish-design .platform-result-table .platform-col-select { width: 48px; text-align: center; }
+    #geo-publish-design .platform-result-table .platform-col-industry { width: 92px; }
+    #geo-publish-design .platform-result-table .platform-col-category { width: 92px; }
+    #geo-publish-design .platform-result-table .platform-col-source { width: 106px; }
+    #geo-publish-design .platform-result-table .platform-col-name { width: 122px; }
+    #geo-publish-design .platform-result-table .platform-col-price { width: 82px; }
+    #geo-publish-design .platform-result-table .platform-col-description { width: 170px; }
+    #geo-publish-design .platform-result-table .platform-col-time { width: 88px; }
+    #geo-publish-design .platform-result-table .platform-col-score { width: 72px; }
+    #geo-publish-design .platform-result-table .platform-col-geo { width: 72px; }
+    #geo-publish-design .platform-result-table .platform-col-region { width: 72px; }
+    #geo-publish-design .platform-result-table .platform-col-case { width: 72px; }
+    #geo-publish-design .platform-result-table input[type=&quot;checkbox&quot;] { width: 15px; height: 15px; accent-color: var(--geo-blue); cursor: pointer; }
+    #geo-publish-design .platform-result-name { color: var(--geo-text); font-weight: 700; }
+    #geo-publish-design .platform-result-sub { margin-top: 3px; color: var(--geo-text-faint); font-size: 9px; }
+    #geo-publish-design .platform-result-price { color: var(--geo-orange); font-size: 11px; font-weight: 700; white-space: nowrap; }
+    #geo-publish-design .platform-result-score { color: var(--geo-blue); font-size: 11px; font-weight: 700; }
+    #geo-publish-design .platform-result-status { display: inline-flex; padding: 3px 5px; border-radius: 4px; color: var(--geo-green); background: var(--geo-green-soft); font-size: 9px; white-space: nowrap; }
+    #geo-publish-design .platform-result-case { color: var(--geo-blue); white-space: nowrap; }
+    #geo-publish-design .platform-result-empty { padding: 24px 14px; color: var(--geo-text-faint); text-align: center; font-size: 11px; }
 
     #geo-publish-design .geo-batch-modal { position: absolute; z-index: 14; inset: 0; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(24, 35, 53, 0.32); }
     #geo-publish-design .geo-batch-card { width: min(520px, 100%); border: 1px solid var(--geo-border); border-radius: 14px; background: var(--geo-surface); box-shadow: 0 18px 48px rgba(31, 47, 72, 0.2); }
@@ -2637,13 +2667,6 @@ html&gt;body{padding:0}&lt;/style&gt;
     #geo-publish-design .source-option { display: flex; align-items: center; gap: 7px; flex: 1; min-height: 36px; padding: 0 10px; border: 1px solid var(--geo-border-strong); border-radius: 7px; color: var(--geo-text-soft); background: var(--geo-surface); cursor: pointer; font-size: 11px; }
     #geo-publish-design .source-option:has(input:checked) { border-color: var(--geo-blue); color: var(--geo-blue); background: var(--geo-blue-soft); }
     #geo-publish-design .source-option input { width: 14px; height: 14px; accent-color: var(--geo-blue); }
-    #geo-publish-design .platform-select-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-    #geo-publish-design .platform-option { position: relative; display: flex; align-items: center; gap: 9px; min-height: 55px; padding: 9px 10px; border: 1px solid var(--geo-border); border-radius: 8px; background: var(--geo-surface); cursor: pointer; }
-    #geo-publish-design .platform-option:has(input:checked) { border-color: var(--geo-blue); background: var(--geo-blue-soft); }
-    #geo-publish-design .platform-option input { width: 15px; height: 15px; accent-color: var(--geo-blue); }
-    #geo-publish-design .platform-name { color: var(--geo-text); font-size: 11px; font-weight: 650; }
-    #geo-publish-design .platform-price { margin-top: 4px; color: var(--geo-text-faint); font-size: 10px; }
-    #geo-publish-design .platform-api { margin-left: auto; align-self: flex-start; padding: 3px 5px; border-radius: 4px; color: var(--geo-green); background: var(--geo-green-soft); font-size: 9px; white-space: nowrap; }
     #geo-publish-design .drawer-cost { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px; border: 1px solid var(--geo-border); border-radius: 8px; background: var(--geo-surface-soft); }
     #geo-publish-design .drawer-cost-label { color: var(--geo-text-soft); font-size: 11px; }
     #geo-publish-design .drawer-cost-value { color: var(--geo-text); font-size: 15px; font-weight: 750; }
@@ -2679,7 +2702,7 @@ html&gt;body{padding:0}&lt;/style&gt;
       #geo-publish-design .creation-grid { grid-template-columns: 1fr; }
       #geo-publish-design .creation-output { min-height: auto; }
       #geo-publish-design .article-ready-top { flex-direction: column; }
-      #geo-publish-design .platform-select-grid { grid-template-columns: 1fr; }
+      #geo-publish-design .platform-result-scroll { max-height: 260px; }
       #geo-publish-design .drawer-foot { align-items: flex-start; flex-direction: column; }
       #geo-publish-design .drawer-submit { width: 100%; }
       #geo-publish-design .geo-platform-searchbar { align-items: stretch; flex-wrap: wrap; }
@@ -3023,12 +3046,12 @@ html&gt;body{padding:0}&lt;/style&gt;
         &lt;/div&gt;
 
         &lt;div class=&quot;drawer-section&quot;&gt;
-          &lt;div class=&quot;drawer-section-title&quot;&gt;选择发文平台 &lt;span&gt;可多选 · &lt;span data-platform-visible-count&gt;13&lt;/span&gt; 个可选&lt;/span&gt;&lt;/div&gt;
-          &lt;div class=&quot;platform-picker&quot; aria-label=&quot;发文平台筛选&quot;&gt;
+          &lt;div class=&quot;drawer-section-title&quot;&gt;选择发布媒体 &lt;span&gt;勾选后可多选 · &lt;span data-platform-visible-count&gt;13&lt;/span&gt; 个搜索结果&lt;/span&gt;&lt;/div&gt;
+          &lt;div class=&quot;platform-picker&quot; aria-label=&quot;发布媒体搜索结果&quot;&gt;
             &lt;div class=&quot;platform-picker-toolbar&quot;&gt;
               &lt;label class=&quot;platform-search&quot; aria-label=&quot;搜索发文平台&quot;&gt;&lt;span&gt;⌕&lt;/span&gt;&lt;input type=&quot;search&quot; placeholder=&quot;搜索平台名称&quot; data-platform-search /&gt;&lt;/label&gt;
             &lt;/div&gt;
-            &lt;div class=&quot;platform-filter-options&quot; aria-label=&quot;发文平台类型筛选&quot;&gt;
+            &lt;div class=&quot;platform-filter-options&quot; aria-label=&quot;发布媒体类型筛选&quot;&gt;
               &lt;button type=&quot;button&quot; class=&quot;geo-filter-option is-active&quot; data-platform-filter data-platform-filter-value=&quot;all&quot;&gt;不限&lt;/button&gt;
               &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;新闻资讯&quot;&gt;新闻资讯&lt;/button&gt;
               &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;财经商业&quot;&gt;财经商业&lt;/button&gt;
@@ -3036,20 +3059,109 @@ html&gt;body{padding:0}&lt;/style&gt;
               &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;健康医疗&quot;&gt;健康医疗&lt;/button&gt;
               &lt;button type=&quot;button&quot; class=&quot;geo-filter-option&quot; data-platform-filter data-platform-filter-value=&quot;行业媒体&quot;&gt;行业媒体&lt;/button&gt;
             &lt;/div&gt;
-            &lt;div class=&quot;platform-select-grid&quot;&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;新浪网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;网易&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;网易&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;凤凰网&quot; data-price=&quot;2.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;凤凰网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.20 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;搜狐网&quot; data-price=&quot;2.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;搜狐网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.20 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;腾讯网&quot; data-price=&quot;2.5&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;腾讯网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.50 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;中国网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 1.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;人民网&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;人民网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;新华网&quot; data-price=&quot;3.8&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;新华网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.80 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;东方网&quot; data-price=&quot;2.5&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;东方网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.50 / 篇 · 新闻资讯&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;财经商业&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;中国经济网&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;中国经济网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 财经商业&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;汽车网站&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;太平洋汽车网&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;太平洋汽车网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 汽车网站&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;健康医疗&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;健康网&quot; data-price=&quot;2.8&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;健康网&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 2.80 / 篇 · 健康医疗&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
-              &lt;label class=&quot;platform-option&quot; data-platform-channel=&quot;行业媒体&quot;&gt;&lt;input type=&quot;checkbox&quot; data-platform=&quot;行业门户&quot; data-price=&quot;3.2&quot; /&gt;&lt;div&gt;&lt;div class=&quot;platform-name&quot;&gt;行业门户&lt;/div&gt;&lt;div class=&quot;platform-price&quot;&gt;¥ 3.20 / 篇 · 行业媒体&lt;/div&gt;&lt;/div&gt;&lt;span class=&quot;platform-api&quot;&gt;API&lt;/span&gt;&lt;/label&gt;
+            &lt;div class=&quot;platform-result-shell&quot;&gt;
+              &lt;div class=&quot;platform-result-caption&quot;&gt;&lt;span&gt;搜索结果 &lt;strong data-platform-result-count&gt;13&lt;/strong&gt; 个&lt;/span&gt;&lt;span&gt;左右滑动查看完整媒体信息&lt;/span&gt;&lt;/div&gt;
+              &lt;div class=&quot;platform-result-scroll&quot;&gt;
+                &lt;table class=&quot;platform-result-table&quot; aria-label=&quot;搜索后的发布媒体信息&quot;&gt;
+                  &lt;thead&gt;
+                    &lt;tr&gt;
+                      &lt;th class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;全选当前媒体&quot; data-platform-select-all /&gt;&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-industry&quot;&gt;所属行业&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-category&quot;&gt;媒体分类&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-source&quot;&gt;信源平台&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-name&quot;&gt;媒体名称&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-price&quot;&gt;价格&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-description&quot;&gt;媒体说明&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-time&quot;&gt;发稿时效&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-score&quot;&gt;推荐评分&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-geo&quot;&gt;GEO可发&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-region&quot;&gt;地域&lt;/th&gt;
+                      &lt;th class=&quot;platform-col-case&quot;&gt;案例&lt;/th&gt;
+                    &lt;/tr&gt;
+                  &lt;/thead&gt;
+                  &lt;tbody&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择新浪网&quot; data-platform=&quot;新浪网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;新浪网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;新浪网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 1.80&lt;/td&gt;&lt;td&gt;全国新闻资讯媒体，覆盖面广&lt;/td&gt;&lt;td&gt;1小时内&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.8&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择网易&quot; data-platform=&quot;网易&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;网易&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;网易&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 1.80&lt;/td&gt;&lt;td&gt;综合新闻与生活资讯频道&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.7&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择凤凰网&quot; data-platform=&quot;凤凰网&quot; data-price=&quot;2.2&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;凤凰网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;凤凰网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 2.20&lt;/td&gt;&lt;td&gt;新闻、财经与生活内容覆盖&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.6&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择搜狐网&quot; data-platform=&quot;搜狐网&quot; data-price=&quot;2.2&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;搜狐网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;搜狐网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 2.20&lt;/td&gt;&lt;td&gt;综合门户，适合热点与消费内容&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.5&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择腾讯网&quot; data-platform=&quot;腾讯网&quot; data-price=&quot;2.5&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;腾讯网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;腾讯网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 2.50&lt;/td&gt;&lt;td&gt;综合资讯与消费场景媒体&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.5&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择中国网&quot; data-platform=&quot;中国网&quot; data-price=&quot;1.8&quot; checked /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;中国网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;中国网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 1.80&lt;/td&gt;&lt;td&gt;全国性综合门户，覆盖多行业&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.6&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择人民网&quot; data-platform=&quot;人民网&quot; data-price=&quot;3.2&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;人民网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;人民网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 3.20&lt;/td&gt;&lt;td&gt;权威综合新闻媒体，审核要求较高&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.8&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择新华网&quot; data-platform=&quot;新华网&quot; data-price=&quot;3.8&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;新华网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;新华网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 3.80&lt;/td&gt;&lt;td&gt;权威资讯媒体，适合品牌类内容&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.8&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;新闻资讯&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择东方网&quot; data-platform=&quot;东方网&quot; data-price=&quot;2.5&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;综合资讯&lt;/td&gt;&lt;td&gt;新闻媒体&lt;/td&gt;&lt;td&gt;东方网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;东方网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 2.50&lt;/td&gt;&lt;td&gt;区域新闻媒体，上海覆盖较强&lt;/td&gt;&lt;td&gt;1小时内&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.4&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;上海&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;财经商业&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择中国经济网&quot; data-platform=&quot;中国经济网&quot; data-price=&quot;3.2&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;财经商业&lt;/td&gt;&lt;td&gt;财经媒体&lt;/td&gt;&lt;td&gt;中国经济网&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;中国经济网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 3.20&lt;/td&gt;&lt;td&gt;财经与产业资讯，适合商业内容&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.5&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;汽车网站&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择太平洋汽车网&quot; data-platform=&quot;太平洋汽车网&quot; data-price=&quot;3.2&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;汽车网站&lt;/td&gt;&lt;td&gt;垂直媒体&lt;/td&gt;&lt;td&gt;其他门户&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;太平洋汽车网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 3.20&lt;/td&gt;&lt;td&gt;汽车行业垂直媒体，适合车型内容&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.3&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;健康医疗&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择健康网&quot; data-platform=&quot;健康网&quot; data-price=&quot;2.8&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;健康医疗&lt;/td&gt;&lt;td&gt;垂直媒体&lt;/td&gt;&lt;td&gt;其他门户&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;健康网&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 2.80&lt;/td&gt;&lt;td&gt;健康生活垂直媒体，适合护肤内容&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.2&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr class=&quot;platform-result-row&quot; data-platform-channel=&quot;行业媒体&quot;&gt;
+                      &lt;td class=&quot;platform-col-select&quot;&gt;&lt;input type=&quot;checkbox&quot; aria-label=&quot;选择行业门户&quot; data-platform=&quot;行业门户&quot; data-price=&quot;3.2&quot; /&gt;&lt;/td&gt;
+                      &lt;td&gt;行业媒体&lt;/td&gt;&lt;td&gt;垂直媒体&lt;/td&gt;&lt;td&gt;其他门户&lt;/td&gt;
+                      &lt;td&gt;&lt;div class=&quot;platform-result-name&quot;&gt;行业门户&lt;/div&gt;&lt;div class=&quot;platform-result-sub&quot;&gt;API 可发&lt;/div&gt;&lt;/td&gt;
+                      &lt;td class=&quot;platform-result-price&quot;&gt;¥ 3.20&lt;/td&gt;&lt;td&gt;行业频道媒体，覆盖细分垂直人群&lt;/td&gt;&lt;td&gt;当天&lt;/td&gt;&lt;td class=&quot;platform-result-score&quot;&gt;4.1&lt;/td&gt;&lt;td&gt;&lt;span class=&quot;platform-result-status&quot;&gt;可发&lt;/span&gt;&lt;/td&gt;&lt;td&gt;全国&lt;/td&gt;&lt;td class=&quot;platform-result-case&quot;&gt;查看案例&lt;/td&gt;
+                    &lt;/tr&gt;
+                  &lt;/tbody&gt;
+                &lt;/table&gt;
+                &lt;div class=&quot;platform-result-empty&quot; data-platform-result-empty hidden&gt;没有找到符合条件的媒体，请调整搜索关键词或筛选条件。&lt;/div&gt;
+              &lt;/div&gt;
             &lt;/div&gt;
           &lt;/div&gt;
         &lt;/div&gt;
@@ -3173,7 +3285,7 @@ html&gt;body{padding:0}&lt;/style&gt;
         const query = search ? search.value.trim().toLowerCase() : &quot;&quot;;
         const activeFilter = one(&quot;[data-platform-filter].is-active&quot;);
         const filterValue = activeFilter ? activeFilter.dataset.platformFilterValue : &quot;all&quot;;
-        const options = all(&quot;.platform-option&quot;);
+        const options = all(&quot;.platform-result-row&quot;);
         let visibleCount = 0;
         options.forEach((option) =&gt; {
           const matchesQuery = !query || option.innerText.toLowerCase().includes(query);
@@ -3184,6 +3296,20 @@ html&gt;body{padding:0}&lt;/style&gt;
         });
         const count = one(&quot;[data-platform-visible-count]&quot;);
         if (count) count.textContent = String(visibleCount);
+        const resultCount = one(&quot;[data-platform-result-count]&quot;);
+        if (resultCount) resultCount.textContent = String(visibleCount);
+        const empty = one(&quot;[data-platform-result-empty]&quot;);
+        if (empty) empty.hidden = visibleCount !== 0;
+        updatePlatformSelectAll();
+      };
+
+      const updatePlatformSelectAll = () =&gt; {
+        const selectAll = one(&quot;[data-platform-select-all]&quot;);
+        if (!selectAll) return;
+        const visibleInputs = all(&quot;.platform-result-row:not([hidden]) input[data-platform]&quot;);
+        const checkedCount = visibleInputs.filter((input) =&gt; input.checked).length;
+        selectAll.checked = visibleInputs.length &gt; 0 &amp;&amp; checkedCount === visibleInputs.length;
+        selectAll.indeterminate = checkedCount &gt; 0 &amp;&amp; checkedCount &lt; visibleInputs.length;
       };
 
       const openBatchSearch = () =&gt; { const modal = one(&quot;[data-batch-modal]&quot;); if (modal) modal.hidden = false; };
@@ -3194,7 +3320,13 @@ html&gt;body{padding:0}&lt;/style&gt;
       all(&quot;[data-open-drawer]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; openDrawer(button.dataset.openDrawer)));
       all(&quot;[data-close-drawer]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, closeDrawer));
       all(&quot;[data-mode]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; { setMode(button.dataset.mode); recalcCost(); }));
-      all(&#x27;input[data-platform]&#x27;).forEach((input) =&gt; input.addEventListener(&quot;change&quot;, recalcCost));
+      all(&#x27;input[data-platform]&#x27;).forEach((input) =&gt; input.addEventListener(&quot;change&quot;, () =&gt; { recalcCost(); updatePlatformSelectAll(); }));
+      const selectAllPlatforms = one(&quot;[data-platform-select-all]&quot;);
+      if (selectAllPlatforms) selectAllPlatforms.addEventListener(&quot;change&quot;, () =&gt; {
+        all(&quot;.platform-result-row:not([hidden]) input[data-platform]&quot;).forEach((input) =&gt; { input.checked = selectAllPlatforms.checked; });
+        recalcCost();
+        updatePlatformSelectAll();
+      });
 
       all(&quot;[data-status-filter]&quot;).forEach((button) =&gt; button.addEventListener(&quot;click&quot;, () =&gt; {
         all(&quot;[data-status-filter]&quot;).forEach((item) =&gt; item.classList.toggle(&quot;is-active&quot;, item === button));
